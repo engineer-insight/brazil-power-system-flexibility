@@ -1,10 +1,20 @@
 # Operação e flexibilidade do sistema elétrico brasileiro
 
-**Felipe Figueiró · Pesquisa aplicada em engenharia elétrica e economia da energia** · [ORCID](https://orcid.org/0009-0004-5838-2555)
+**Felipe Figueiró · Engenheiro eletricista e consultor em energia · Setor elétrico desde 2014** · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
 **Português** · [English](./README.md) · [Portfólio de pesquisa](https://github.com/engineer-insight/engineer-insight/blob/main/README.pt-BR.md) · [Como citar](./CITATION.md)
 
 Como a flexibilidade pode conciliar mudanças nos horários de consumo e geração com as restrições físicas e econômicas do Sistema Interligado Nacional (SIN)? Esta linha de pesquisa relaciona operação, integração de renováveis e recursos do lado da demanda, considerando as diferenças entre condições sistêmicas e locais da rede.
+
+## Contexto profissional e consultoria
+
+Atuo no setor elétrico desde junho de 2014 (cerca de 13 anos de experiência em dezembro de 2026), com mais de uma década na **GV Energy / ENGIE Soluções (2014–2025)** e consultoria independente pela **AXIONN desde 2025**.
+
+A experiência em gestão de energia de consumidores, análise de curvas de carga, medição e inteligência comercial oferece uma perspectiva do lado da demanda para investigar flexibilidade. A consultoria independente pela AXIONN amplia essa atuação para estudos técnico-econômicos de armazenamento e recursos distribuídos, oportunidades de mercado e cenários regulatórios.
+
+A pesquisa conecta evidências sistêmicas do ONS e da CCEE a questões práticas de investimento e negócios: em quais condições a flexibilidade tem valor, como avaliar aplicações de armazenamento e por que as condições locais da rede podem divergir dos sinais sistêmicos.
+
+[Trajetória profissional](https://github.com/engineer-insight/engineer-insight/blob/main/README.pt-BR.md#trajetória-profissional-e-entregas) · [Consultoria AXIONN](https://axionnenergia.com/sobre)
 
 ## Agenda de pesquisa
 
