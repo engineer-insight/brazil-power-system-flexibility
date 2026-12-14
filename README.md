@@ -8,8 +8,8 @@ How can flexibility help reconcile the changing timing of electricity demand and
 
 ## Findings and implications
 
-- **8.17 TWh** of restricted generation in January–April 2026, with an indicative PLD-based economic valuation of **BRL 1.34 billion**, in an ONS-based analysis reported by Valor Econômico in May. This is not realized financial loss.
-- In an exploratory analysis of **1,092 Type III plants** during the 7 June and 23 August 2026 events, 99 showed recurring generation-drop patterns. Recurrence does not establish an electrical cause or a curtailment instruction.
+- **8.17 TWh** of restricted generation in January–April 2026, with an indicative economic valuation based on Brazil's short-term settlement price (PLD) of **BRL 1.34 billion**, in an analysis using data from Brazil's national system operator (ONS), reported by Valor Econômico in May. This is not realized financial loss.
+- In an exploratory analysis of **1,092 Type III plants** (not centrally dispatched) during the 7 June and 23 August 2026 events, 99 showed recurring generation-drop patterns. Recurrence does not establish an electrical cause or a curtailment instruction.
 
 **Practical implication:** the value of flexibility depends on when and where it can respond to constraints. This evidence informs generation-risk assessment, distribution observability and the evaluation of storage and demand-response opportunities.
 
