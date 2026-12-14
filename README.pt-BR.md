@@ -1,8 +1,8 @@
 # Operação e flexibilidade do sistema elétrico brasileiro
 
-**Felipe Figueiró · Pesquisa aplicada em engenharia elétrica e economia da energia**
+**Felipe Figueiró · Pesquisa aplicada em engenharia elétrica e economia da energia** · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
-**Português** · [English](./README.md) · [Portfólio de pesquisa](https://github.com/engineer-insight/engineer-insight/blob/main/README.pt-BR.md)
+**Português** · [English](./README.md) · [Portfólio de pesquisa](https://github.com/engineer-insight/engineer-insight/blob/main/README.pt-BR.md) · [Como citar](./CITATION.md)
 
 Como a flexibilidade pode conciliar mudanças nos horários de consumo e geração com as restrições físicas e econômicas do Sistema Interligado Nacional (SIN)? Esta linha de pesquisa relaciona operação, integração de renováveis e recursos do lado da demanda, considerando as diferenças entre condições sistêmicas e locais da rede.
 
