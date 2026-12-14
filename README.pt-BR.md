@@ -1,0 +1,51 @@
+# Operação e flexibilidade do sistema elétrico brasileiro
+
+**Felipe Figueiró · Pesquisa aplicada em engenharia elétrica e economia da energia**
+
+**Português** · [English](./README.md) · [Portfólio de pesquisa](https://github.com/engineer-insight/engineer-insight/blob/main/README.pt-BR.md)
+
+Como a flexibilidade pode conciliar mudanças nos horários de consumo e geração com as restrições físicas e econômicas do Sistema Interligado Nacional (SIN)? Esta linha de pesquisa relaciona operação, integração de renováveis e recursos do lado da demanda, considerando as diferenças entre condições sistêmicas e locais da rede.
+
+## Agenda de pesquisa
+
+| Tema | Questão de investigação |
+| :--- | :--- |
+| Carga e carga residual | Como as mudanças na geração e no consumo se refletem nos perfis de carga, rampas e pontas? |
+| Integração de renováveis e curtailment | Em quais condições operacionais ocorre a restrição da geração e quais as implicações para a flexibilidade? |
+| Armazenamento e resposta da demanda | Como BESS e cargas flexíveis podem contribuir para as necessidades do sistema e das redes? |
+| Condições operacionais e econômicas | Como as condições do SIN se relacionam com os sinais econômicos e os riscos operacionais? |
+| Coordenação temporal e recursos distribuídos | Quais os efeitos da coordenação do consumo, da recarga de veículos e da geração distribuída? |
+
+Os temas delimitam o escopo de investigação e não representam estudos necessariamente concluídos.
+
+## Pesquisas e publicações disponíveis
+
+| Documento | Situação e relação com a pesquisa |
+| :--- | :--- |
+| [Nota Técnica I · Tarifas horárias, 22/11/2026](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) | Nota publicada; as pp. 11 e 14 registram a conexão com a análise da carga residual a partir de dados do ONS. |
+| [Nota Técnica II · 09/12/2026](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) | Nota publicada; redes-tipo de distribuição e sensibilidade à duração e ao horário da reposição de carga. |
+| [Quando a flexibilidade do consumidor também beneficia o sistema](https://canalsolar.com.br/quando-flexibilidade-consumidor-tambem-benefecia-sistema/) | Artigo público, *Canal Solar*, 2026. |
+| [A era da eletricidade exige olhar além da energia média](https://megawhat.uol.com.br/opiniao-da-comunidade/a-era-da-eletricidade-exige-olhar-alem-da-energia-media/) | Artigo público, *MegaWhat*, 2026. |
+| [Pesquisa em andamento · SIN](https://github.com/engineer-insight/engineer-insight/blob/main/research/sin-operational-regimes/README.pt-BR.md) | Escopo público; manuscrito reservado. |
+
+## Evidências e prática analítica
+
+A pesquisa utiliza informações públicas do ONS e da CCEE. As referências às bases, datas, definições e limitações de cada estudo são documentadas junto às respectivas publicações. Resultados sistêmicos não constituem automaticamente evidência sobre alimentadores individuais. Simulações e cenários são diferenciados da operação observada.
+
+Fontes institucionais: [Dados abertos do ONS](https://dados.ons.org.br/) · [CCEE](https://www.ccee.org.br/) · [ANEEL](https://www.gov.br/aneel/pt-br) · [EPE](https://www.epe.gov.br/pt).
+
+## Conexões com as outras linhas de pesquisa
+
+- [Tarifas e baixa tensão](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) — sinais de preço, flexibilidade do consumo e restrições locais das redes.
+- [Mercado livre e varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.pt-BR.md) — sinais econômicos, exposição a riscos e valor comercial da flexibilidade.
+- [Portfólio integrado de pesquisa](https://github.com/engineer-insight/engineer-insight/blob/main/research/README.pt-BR.md).
+
+## Divulgação
+
+São apresentados materiais já públicos e referências autorizadas para divulgação. Manuscritos inéditos, hipóteses específicas, materiais de discussão acadêmica, algoritmos proprietários e ferramentas comerciais permanecem fora do repositório. Novos trabalhos serão incluídos após conclusão e definição das condições de autoria e divulgação.
+
+[Escopo da pesquisa acadêmica](https://github.com/engineer-insight/engineer-insight/blob/main/research/sin-operational-regimes/README.pt-BR.md) · [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) · [Estudos na AXIONN](https://axionnenergia.com/intelligence)
+
+---
+
+**Copyright © 2026 Felipe Figueiró. Todos os direitos reservados.** O acesso público não constitui licença de código aberto. Citações acadêmicas com atribuição são bem-vindas; materiais de terceiros e obras em coautoria mantêm seus respectivos termos. [Direitos autorais e condições de uso](./COPYRIGHT.md).
