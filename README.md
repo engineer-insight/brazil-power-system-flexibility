@@ -1,8 +1,8 @@
 # Brazilian power-system operation and flexibility
 
-**Felipe Figueiró · Applied research in electrical engineering and energy economics**
+**Felipe Figueiró · Applied research in electrical engineering and energy economics** · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
-[Português](./README.pt-BR.md) · **English** · [Research portfolio](https://github.com/engineer-insight)
+[Português](./README.pt-BR.md) · **English** · [Research portfolio](https://github.com/engineer-insight) · [Citation guide](./CITATION.md)
 
 How can flexibility help reconcile the changing timing of electricity demand and generation with the physical and economic constraints of Brazil's interconnected power system? This research area connects system operation, renewable integration and demand-side resources, with attention to the differences between system-wide and local network conditions.
 
