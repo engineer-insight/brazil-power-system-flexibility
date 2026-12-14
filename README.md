@@ -26,8 +26,6 @@ The research connects system-level evidence from ONS and CCEE with practical que
 | Operational-economic conditions | How do system conditions relate to economic signals and operational risks? |
 | Time coordination and distributed resources | What are the implications of coordinated consumption, EV charging and distributed generation? |
 
-The research agenda encompasses the following themes.
-
 ## Public research and publications
 
 | Document | Status and relevance |
@@ -40,9 +38,23 @@ The research agenda encompasses the following themes.
 
 ## Curtailment, Type III plants and distribution coordination
 
-This area includes investigations of wind and solar generation restrictions, indicative economic valuation using PLD, and Type III generation patterns in 2026 events. Calculations reported by Valor Econômico on 6 May 2026 were covered by [GESEL/UFRJ](https://gesel.ie.ufrj.br/ife/ife-diario-6406/); the authored analysis [Quando a operação atravessa a fronteira da distribuição](https://axionnenergia.com/leituras/operacao-sin-fronteira-distribuicao), dated 26 August 2026, examines observability and coordination of distribution-connected resources.
+I examine the volumes, temporal and geographical distribution, and economic valuation of renewable generation restrictions. ONS constrained-off records cover Type I, II-B and II-C plants. Analysis of Type III resources requires distinct evidence, including observed generation series and system operating conditions.
 
-[Methodological record, applications, sources and coverage](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/curtailment-and-distribution.md). Observed generation-drop patterns are exploratory evidence and do not establish individual curtailment instructions or specific electrical causes.
+### Public evidence and industry coverage
+
+| Date | Record | Evidence and scope |
+| :--- | :--- | :--- |
+| 6 May 2026 | Valor Econômico: April curtailment coverage; [GESEL/UFRJ record](https://gesel.ie.ufrj.br/ife/ife-diario-6406/), [XP Energy Radar](https://conteudos.xpi.com.br/acoes/relatorios/congresso-pode-acelerar-tramitacao-de-pdl-que-invalida-lrcap-veja-o-radar-energia-xp-maio/) and [ABDIB](https://www.abdib.org.br/noticias-do-dia-07-05-2026/) | ONS-based calculations attributed to Felipe Figueiró: approximately 2.4 TWh restricted in April and 8.17 TWh in January–April; estimated economic value of BRL 1.34 billion using PLD as a reference. Reported rates depend on the denominator; these are not audited financial losses. |
+| 10 Jun 2026 | Valor Econômico: [ONS deve acionar plano de cortes de energia por mais vezes (public reproduction)](https://painelrioverde.wordpress.com/2026/06/10/ons-deve-acionar-plano-de-cortes-de-energia-por-mais-vezes/) | Technical contribution on the 7 June event, residual load, the duck curve and late-afternoon supply recovery requirements. |
+| 26 Aug 2026 | AXIONN: [Quando a operação atravessa a fronteira da distribuição](https://axionnenergia.com/leituras/operacao-sin-fronteira-distribuicao) | Author's analysis of events involving Type III plants and implications for distribution-network observability and coordination. |
+| Sep 2026 | [MegaWhat: A era da eletricidade exige olhar além da energia média](https://megawhat.uol.com.br/opiniao-da-comunidade/a-era-da-eletricidade-exige-olhar-alem-da-energia-media/); [GESEL/UFRJ coverage](https://gesel.ie.ufrj.br/ife/iecc-389/) | Authored article on residual load, ramps, location, constraints and flexibility value. |
+| Oct 2026 | AXIONN: [Usinas Tipo III: o que muda quando acompanhamos os mesmos ativos](https://pt.linkedin.com/posts/axionnenergia_usinas-tipo-iii-o-que-muda-quando-acompanhamos-activity-7513187660958425088-PACd) | Public summary of exploratory analysis of 1,092 plants in the 7 June and 23 August events; 99 showed recurring drop patterns in both. Recurrence does not establish the cause or a curtailment instruction. |
+| 8 Nov 2026 | [Canal Solar: Quando a flexibilidade do consumidor também beneficia o sistema](https://canalsolar.com.br/quando-flexibilidade-consumidor-tambem-benefecia-sistema/) | Authored article distinguishing individual savings from additional network and system benefits. |
+| 30 Nov 2026 | ANEEL Public Consultation 33/2026, case 48500.002211/2026-10: [regulatory participation record](https://axionnenergia.com/intelligence) | Submission on distributed-resource observability and coordination, including physical and temporal reference, verifiable response, net effects and assessment criteria. |
+
+XP, ABDIB and GESEL coverage of the May report refers to the same investigation, not independent validation. References to Valor Econômico link to publicly accessible reproductions. The Type III analysis is independent and exploratory, not an official ONS or CCEE result.
+
+PLD-based valuation indicates economic exposure rather than realized financial losses or regulatory compensation. Recurring generation-drop patterns in Type III plants do not independently establish curtailment instructions or specific electrical causes. [Methods and applications](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/curtailment-and-distribution.md).
 
 ## Evidence and analytical practice
 
@@ -52,8 +64,8 @@ Primary-source entry points: [ONS open data](https://dados.ons.org.br/) · [CCEE
 
 ## Connections to other research areas
 
-- [Tariffs and low-voltage consumers](https://github.com/engineer-insight/brazil-time-of-use-tariffs) — price signals, flexible demand and local distribution-network constraints.
-- [Electricity markets and retail competition](https://github.com/engineer-insight/brazil-electricity-market) — economic signals, exposure to risk and the commercial value of flexibility.
+- [Tariffs and low-voltage consumers](https://github.com/engineer-insight/brazil-time-of-use-tariffs): price signals, flexible demand and local distribution-network constraints.
+- [Electricity markets and retail competition](https://github.com/engineer-insight/brazil-electricity-market): economic signals, exposure to risk and the commercial value of flexibility.
 - [Integrated research portfolio](https://github.com/engineer-insight/engineer-insight/blob/main/research/README.md).
 
 ## Publication policy
@@ -64,4 +76,5 @@ This collection presents published research, technical references and documented
 
 ---
 
-**Copyright © 2026 Felipe Figueiró. All rights reserved.** Public access does not constitute an open-source license. Academic citation with attribution is welcome; third-party and co-authored materials retain their respective terms. [Copyright and permitted use](./COPYRIGHT.md).
+**Copyright © 2026 Felipe Figueiró. All rights reserved.** Academic citation with attribution is welcome.
+[Copyright and permitted use](./COPYRIGHT.md).

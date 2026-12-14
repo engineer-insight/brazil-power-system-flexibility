@@ -26,8 +26,6 @@ A pesquisa conecta evidências sistêmicas do ONS e da CCEE a questões prática
 | Condições operacionais e econômicas | Como as condições do SIN se relacionam com os sinais econômicos e os riscos operacionais? |
 | Coordenação temporal e recursos distribuídos | Quais os efeitos da coordenação do consumo, da recarga de veículos e da geração distribuída? |
 
-Os temas delimitam o escopo da pesquisa.
-
 ## Pesquisas e publicações disponíveis
 
 | Documento | Situação e relação com a pesquisa |
@@ -40,9 +38,23 @@ Os temas delimitam o escopo da pesquisa.
 
 ## Curtailment, usinas Tipo III e coordenação da distribuição
 
-A linha inclui investigações de cortes de geração eólica e solar, valoração econômica com referência ao PLD e padrões de geração de ativos Tipo III em eventos de 2026. Os cálculos publicados pelo Valor Econômico em 06/05/2026 foram repercutidos pelo [GESEL/UFRJ](https://gesel.ie.ufrj.br/ife/ife-diario-6406/); a análise autoral [Quando a operação atravessa a fronteira da distribuição](https://axionnenergia.com/leituras/operacao-sin-fronteira-distribuicao), de 26/08/2026, trata da observabilidade e coordenação dos recursos conectados à distribuição.
+Investigo os volumes, a distribuição temporal e territorial e a valoração econômica das restrições de geração renovável. Os registros de constrained-off do ONS abrangem usinas Tipo I, II-B e II-C. A análise dos recursos Tipo III requer evidências específicas, incluindo séries de geração observada e contexto operacional.
 
-[Registro metodológico, aplicações, fontes e repercussão](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/curtailment-and-distribution.pt-BR.md). Os padrões de queda de geração são evidências exploratórias e não comprovam isoladamente comandos de corte ou causas elétricas específicas.
+### Evidências públicas e repercussão
+
+| Data | Registro | Evidência e alcance |
+| :--- | :--- | :--- |
+| 06/05/2026 | Valor Econômico: matéria sobre os cortes de abril; [registro GESEL/UFRJ](https://gesel.ie.ufrj.br/ife/ife-diario-6406/), [Radar Energia XP](https://conteudos.xpi.com.br/acoes/relatorios/congresso-pode-acelerar-tramitacao-de-pdl-que-invalida-lrcap-veja-o-radar-energia-xp-maio/) e [ABDIB](https://www.abdib.org.br/noticias-do-dia-07-05-2026/) | Cálculos atribuídos a Felipe Figueiró com base no ONS: cerca de 2,4 TWh restringidos em abril e 8,17 TWh no acumulado de janeiro a abril; estimativa econômica de R$ 1,34 bilhão a partir do PLD. Percentuais publicados dependem do denominador utilizado; não representam perdas contábeis auditadas. |
+| 10/06/2026 | Valor Econômico: [ONS deve acionar plano de cortes de energia por mais vezes (reprodução pública)](https://painelrioverde.wordpress.com/2026/06/10/ons-deve-acionar-plano-de-cortes-de-energia-por-mais-vezes/) | Participação técnica na análise do evento de 07/06, envolvendo carga residual, curva do pato e necessidade de recomposição da oferta no fim da tarde. |
+| 26/08/2026 | AXIONN: [Quando a operação atravessa a fronteira da distribuição](https://axionnenergia.com/leituras/operacao-sin-fronteira-distribuicao) | Análise autoral dos acionamentos envolvendo usinas Tipo III e das implicações para observabilidade e coordenação das redes. |
+| Setembro de 2026 | [MegaWhat: A era da eletricidade exige olhar além da energia média](https://megawhat.uol.com.br/opiniao-da-comunidade/a-era-da-eletricidade-exige-olhar-alem-da-energia-media/); [divulgação GESEL/UFRJ](https://gesel.ie.ufrj.br/ife/iecc-389/) | Artigo autoral sobre carga líquida, rampas, localização, restrições e valor da flexibilidade. |
+| Outubro de 2026 | AXIONN: [Usinas Tipo III: o que muda quando acompanhamos os mesmos ativos](https://pt.linkedin.com/posts/axionnenergia_usinas-tipo-iii-o-que-muda-quando-acompanhamos-activity-7513187660958425088-PACd) | Divulgação de estudo exploratório de 1.092 usinas acompanhadas nos episódios de 07/06 e 23/08; 99 apresentaram padrão de queda recorrente nos dois episódios. Recorrência não comprova causa ou comando de corte. |
+| 08/11/2026 | [Canal Solar: Quando a flexibilidade do consumidor também beneficia o sistema](https://canalsolar.com.br/quando-flexibilidade-consumidor-tambem-benefecia-sistema/) | Artigo autoral que distingue economia individual e contribuição adicional à rede e ao sistema. |
+| 30/11/2026 | CP ANEEL nº 33/2026, processo 48500.002211/2026-10: [acervo de participação regulatória](https://axionnenergia.com/intelligence) | Contribuição apresentada sobre observabilidade e coordenação dos REDs, incluindo referência física e temporal, resposta verificável, efeito líquido e critérios de avaliação. |
+
+As referências da XP, ABDIB e GESEL à matéria de maio são repercussões da mesma investigação, não validações independentes. As referências ao Valor Econômico remetem às reproduções públicas. O estudo das usinas Tipo III é autoral e exploratório, não um resultado oficial do ONS ou da CCEE.
+
+A valoração pelo PLD é uma referência indicativa de exposição econômica, distinta de perda financeira realizada ou compensação regulatória. A recorrência de padrões de queda de geração Tipo III não comprova, isoladamente, comando de corte ou causa elétrica específica. [Métodos e aplicações](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/curtailment-and-distribution.pt-BR.md).
 
 ## Evidências e prática analítica
 
@@ -52,8 +64,8 @@ Fontes institucionais: [Dados abertos do ONS](https://dados.ons.org.br/) · [CCE
 
 ## Conexões com as outras linhas de pesquisa
 
-- [Tarifas e baixa tensão](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) — sinais de preço, flexibilidade do consumo e restrições locais das redes.
-- [Mercado livre e varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.pt-BR.md) — sinais econômicos, exposição a riscos e valor comercial da flexibilidade.
+- [Tarifas e baixa tensão](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md): sinais de preço, flexibilidade do consumo e restrições locais das redes.
+- [Mercado livre e varejista](https://github.com/engineer-insight/brazil-electricity-market/blob/main/README.pt-BR.md): sinais econômicos, exposição a riscos e valor comercial da flexibilidade.
 - [Portfólio integrado de pesquisa](https://github.com/engineer-insight/engineer-insight/blob/main/research/README.pt-BR.md).
 
 ## Divulgação
@@ -64,4 +76,5 @@ O acervo reúne pesquisas publicadas, referências técnicas e análises setoria
 
 ---
 
-**Copyright © 2026 Felipe Figueiró. Todos os direitos reservados.** O acesso público não constitui licença de código aberto. Citações acadêmicas com atribuição são bem-vindas; materiais de terceiros e obras em coautoria mantêm seus respectivos termos. [Direitos autorais e condições de uso](./COPYRIGHT.md).
+**Copyright © 2026 Felipe Figueiró. Todos os direitos reservados.** Citações acadêmicas com atribuição são bem-vindas.
+[Direitos autorais e condições de uso](./COPYRIGHT.md).
