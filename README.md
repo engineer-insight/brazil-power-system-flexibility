@@ -1,10 +1,20 @@
 # Brazilian power-system operation and flexibility
 
-**Felipe Figueiró · Applied research in electrical engineering and energy economics** · [ORCID](https://orcid.org/0009-0004-5838-2555)
+**Felipe Figueiró · Electrical engineer and energy consultant · Electricity sector since 2014** · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
 [Português](./README.pt-BR.md) · **English** · [Research portfolio](https://github.com/engineer-insight) · [Citation guide](./CITATION.md)
 
 How can flexibility help reconcile the changing timing of electricity demand and generation with the physical and economic constraints of Brazil's interconnected power system? This research area connects system operation, renewable integration and demand-side resources, with attention to the differences between system-wide and local network conditions.
+
+## Professional and consulting context
+
+I have worked in Brazil's electricity sector since June 2014 (nearly 13 years of experience as of December 2026), including more than a decade at **GV Energy / ENGIE Soluções (2014–2025)** and independent consulting through **AXIONN since 2025**.
+
+My background in consumer energy management, load analysis, metering and commercial intelligence provides a demand-side perspective on system flexibility. Independent consulting at AXIONN extends this experience to technical-economic assessment of storage and distributed energy resources, market opportunities and regulatory scenarios.
+
+The research connects system-level evidence from ONS and CCEE with practical questions relevant to investment and business decisions: when flexible demand is valuable, how to assess storage applications and how local network conditions may differ from system-wide signals.
+
+[Professional experience](https://github.com/engineer-insight/engineer-insight/blob/main/README.md#professional-experience-and-delivery) · [AXIONN consulting](https://axionnenergia.com/sobre)
 
 ## Research agenda
 
