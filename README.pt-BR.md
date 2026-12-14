@@ -26,7 +26,7 @@ A pesquisa conecta evidências sistêmicas do ONS e da CCEE a questões prática
 | Condições operacionais e econômicas | Como as condições do SIN se relacionam com os sinais econômicos e os riscos operacionais? |
 | Coordenação temporal e recursos distribuídos | Quais os efeitos da coordenação do consumo, da recarga de veículos e da geração distribuída? |
 
-Os temas delimitam o escopo de investigação e não representam estudos necessariamente concluídos.
+Os temas delimitam o escopo da pesquisa.
 
 ## Pesquisas e publicações disponíveis
 
@@ -36,7 +36,7 @@ Os temas delimitam o escopo de investigação e não representam estudos necessa
 | [Nota Técnica II · 09/12/2026](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) | Nota publicada; redes-tipo de distribuição e sensibilidade à duração e ao horário da reposição de carga. |
 | [Quando a flexibilidade do consumidor também beneficia o sistema](https://canalsolar.com.br/quando-flexibilidade-consumidor-tambem-benefecia-sistema/) | Artigo público, *Canal Solar*, 2026. |
 | [A era da eletricidade exige olhar além da energia média](https://megawhat.uol.com.br/opiniao-da-comunidade/a-era-da-eletricidade-exige-olhar-alem-da-energia-media/) | Artigo público, *MegaWhat*, 2026. |
-| [Pesquisa em andamento · SIN](https://github.com/engineer-insight/engineer-insight/blob/main/research/sin-operational-regimes/README.pt-BR.md) | Escopo público; manuscrito reservado. |
+| [Escopo de pesquisa · SIN](https://github.com/engineer-insight/engineer-insight/blob/main/research/sin-operational-regimes/README.pt-BR.md) | Escopo e referências técnicas. |
 
 ## Curtailment, usinas Tipo III e coordenação da distribuição
 
@@ -58,7 +58,7 @@ Fontes institucionais: [Dados abertos do ONS](https://dados.ons.org.br/) · [CCE
 
 ## Divulgação
 
-São apresentados materiais já públicos e referências autorizadas para divulgação. Manuscritos inéditos, hipóteses específicas, materiais de discussão acadêmica, algoritmos proprietários e ferramentas comerciais permanecem fora do repositório. Novos trabalhos serão incluídos após conclusão e definição das condições de autoria e divulgação.
+O acervo reúne pesquisas publicadas, referências técnicas e análises setoriais documentadas.
 
 [Escopo da pesquisa acadêmica](https://github.com/engineer-insight/engineer-insight/blob/main/research/sin-operational-regimes/README.pt-BR.md) · [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) · [Estudos na AXIONN](https://axionnenergia.com/intelligence)
 

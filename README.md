@@ -26,7 +26,7 @@ The research connects system-level evidence from ONS and CCEE with practical que
 | Operational-economic conditions | How do system conditions relate to economic signals and operational risks? |
 | Time coordination and distributed resources | What are the implications of coordinated consumption, EV charging and distributed generation? |
 
-The themes define the scope of investigation, not a claim that each study has been completed.
+The research agenda encompasses the following themes.
 
 ## Public research and publications
 
@@ -36,7 +36,7 @@ The themes define the scope of investigation, not a claim that each study has be
 | [Technical Note II · 9 Dec 2026](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) | Published technical note; representative distribution-network curves and sensitivity to the timing and concentration of load restoration. |
 | [When consumer flexibility also benefits the power system](https://canalsolar.com.br/quando-flexibilidade-consumidor-tambem-benefecia-sistema/) | Public article, *Canal Solar*, 2026 (Portuguese). |
 | [The age of electricity calls for looking beyond average consumption](https://megawhat.uol.com.br/opiniao-da-comunidade/a-era-da-eletricidade-exige-olhar-alem-da-energia-media/) | Public article, *MegaWhat*, 2026 (Portuguese). |
-| [Ongoing research · SIN](https://github.com/engineer-insight/engineer-insight/blob/main/research/sin-operational-regimes/README.md) | Public scope; manuscript not released. |
+| [Research scope · SIN](https://github.com/engineer-insight/engineer-insight/blob/main/research/sin-operational-regimes/README.md) | Research scope and technical references. |
 
 ## Curtailment, Type III plants and distribution coordination
 
@@ -58,7 +58,7 @@ Primary-source entry points: [ONS open data](https://dados.ons.org.br/) · [CCEE
 
 ## Publication policy
 
-Only materials cleared for public disclosure and existing public references are presented here. Unpublished manuscripts, specific hypotheses, academic discussion material, proprietary algorithms and commercial tools remain outside this repository. Further publications will be added when completed and authorship and disclosure arrangements are settled.
+This collection presents published research, technical references and documented sector analyses.
 
 [Academic research scope](https://github.com/engineer-insight/engineer-insight/blob/main/research/sin-operational-regimes/README.md) · [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [AXIONN research](https://axionnenergia.com/intelligence)
 
