@@ -1,0 +1,51 @@
+# Brazilian power-system operation and flexibility
+
+**Felipe Figueiró · Applied research in electrical engineering and energy economics**
+
+[Português](./README.pt-BR.md) · **English** · [Research portfolio](https://github.com/engineer-insight)
+
+How can flexibility help reconcile the changing timing of electricity demand and generation with the physical and economic constraints of Brazil's interconnected power system? This research area connects system operation, renewable integration and demand-side resources, with attention to the differences between system-wide and local network conditions.
+
+## Research agenda
+
+| Theme | Analytical question |
+| :--- | :--- |
+| Demand and residual load | How are changes in generation and consumption reflected in load profiles, ramps and peaks? |
+| Renewable integration and curtailment | Under which operational conditions is generation constrained, and what are the implications for flexibility? |
+| Storage and demand response | How can batteries and flexible loads contribute to system and network requirements? |
+| Operational-economic conditions | How do system conditions relate to economic signals and operational risks? |
+| Time coordination and distributed resources | What are the implications of coordinated consumption, EV charging and distributed generation? |
+
+The themes define the scope of investigation, not a claim that each study has been completed.
+
+## Public research and publications
+
+| Document | Status and relevance |
+| :--- | :--- |
+| [Technical Note I · Time-of-use tariffs, 22 Nov 2026](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) | Published technical note; pp. 11 and 14 document the connection to ONS-based residual-load analysis. |
+| [Technical Note II · 9 Dec 2026](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) | Published technical note; representative distribution-network curves and sensitivity to the timing and concentration of load restoration. |
+| [When consumer flexibility also benefits the power system](https://canalsolar.com.br/quando-flexibilidade-consumidor-tambem-benefecia-sistema/) | Public article, *Canal Solar*, 2026 (Portuguese). |
+| [The age of electricity calls for looking beyond average consumption](https://megawhat.uol.com.br/opiniao-da-comunidade/a-era-da-eletricidade-exige-olhar-alem-da-energia-media/) | Public article, *MegaWhat*, 2026 (Portuguese). |
+| [Ongoing research · SIN](https://github.com/engineer-insight/engineer-insight/blob/main/research/sin-operational-regimes/README.md) | Public scope; manuscript not released. |
+
+## Evidence and analytical practice
+
+The research draws on public information from ONS and CCEE. Study-specific data references, dates, definitions and limitations are documented with the respective publications. System-level results are not automatically evidence of conditions on individual feeders. Simulations and scenarios are distinguished from observed system operation.
+
+Primary-source entry points: [ONS open data](https://dados.ons.org.br/) · [CCEE](https://www.ccee.org.br/) · [ANEEL](https://www.gov.br/aneel/pt-br) · [EPE](https://www.epe.gov.br/pt).
+
+## Connections to other research areas
+
+- [Tariffs and low-voltage consumers](https://github.com/engineer-insight/brazil-time-of-use-tariffs) — price signals, flexible demand and local distribution-network constraints.
+- [Electricity markets and retail competition](https://github.com/engineer-insight/brazil-electricity-market) — economic signals, exposure to risk and the commercial value of flexibility.
+- [Integrated research portfolio](https://github.com/engineer-insight/engineer-insight/blob/main/research/README.md).
+
+## Publication policy
+
+Only materials cleared for public disclosure and existing public references are presented here. Unpublished manuscripts, specific hypotheses, academic discussion material, proprietary algorithms and commercial tools remain outside this repository. Further publications will be added when completed and authorship and disclosure arrangements are settled.
+
+[Academic research scope](https://github.com/engineer-insight/engineer-insight/blob/main/research/sin-operational-regimes/README.md) · [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [AXIONN research](https://axionnenergia.com/intelligence)
+
+---
+
+**Copyright © 2026 Felipe Figueiró. All rights reserved.** Public access does not constitute an open-source license. Academic citation with attribution is welcome; third-party and co-authored materials retain their respective terms. [Copyright and permitted use](./COPYRIGHT.md).
