@@ -6,6 +6,15 @@
 
 Como a flexibilidade pode conciliar mudanças nos horários de consumo e geração com as restrições físicas e econômicas do Sistema Interligado Nacional (SIN)? Esta linha de pesquisa relaciona operação, integração de renováveis e recursos do lado da demanda, considerando as diferenças entre condições sistêmicas e locais da rede.
 
+## Resultados e implicações
+
+- **8,17 TWh** de geração restringida entre janeiro e abril de 2026, com estimativa econômica indicativa de **R$ 1,34 bilhão** pelo PLD, em análise com dados do ONS repercutida pelo Valor Econômico em maio. Não representa perda financeira realizada.
+- Em estudo exploratório de **1.092 usinas Tipo III** nos episódios de 7 de junho e 23 de agosto de 2026, 99 apresentaram padrões recorrentes de queda de geração. Recorrência não comprova causa elétrica ou comando de corte.
+
+**Implicação prática:** o valor da flexibilidade depende de quando e onde ela pode responder às restrições. Essas evidências subsidiam avaliação de riscos de geração, observabilidade da distribuição e análise de oportunidades de armazenamento e resposta da demanda.
+
+[Referências públicas e limitações](#curtailment-usinas-tipo-iii-e-coordenação-da-distribuição)
+
 ## Contexto profissional e consultoria
 
 Atuo no setor elétrico desde junho de 2014 (cerca de 13 anos de experiência em dezembro de 2026), com mais de uma década na **GV Energy / ENGIE Soluções (2014–2025)** e consultoria independente pela **AXIONN desde 2025**.
