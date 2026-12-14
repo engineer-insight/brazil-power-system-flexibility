@@ -38,6 +38,12 @@ The themes define the scope of investigation, not a claim that each study has be
 | [The age of electricity calls for looking beyond average consumption](https://megawhat.uol.com.br/opiniao-da-comunidade/a-era-da-eletricidade-exige-olhar-alem-da-energia-media/) | Public article, *MegaWhat*, 2026 (Portuguese). |
 | [Ongoing research · SIN](https://github.com/engineer-insight/engineer-insight/blob/main/research/sin-operational-regimes/README.md) | Public scope; manuscript not released. |
 
+## Curtailment, Type III plants and distribution coordination
+
+This area includes investigations of wind and solar generation restrictions, indicative economic valuation using PLD, and Type III generation patterns in 2026 events. Calculations reported by Valor Econômico on 6 May 2026 were covered by [GESEL/UFRJ](https://gesel.ie.ufrj.br/ife/ife-diario-6406/); the authored analysis [Quando a operação atravessa a fronteira da distribuição](https://axionnenergia.com/leituras/operacao-sin-fronteira-distribuicao), dated 26 August 2026, examines observability and coordination of distribution-connected resources.
+
+[Methodological record, applications, sources and coverage](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/curtailment-and-distribution.md). Observed generation-drop patterns are exploratory evidence and do not establish individual curtailment instructions or specific electrical causes.
+
 ## Evidence and analytical practice
 
 The research draws on public information from ONS and CCEE. Study-specific data references, dates, definitions and limitations are documented with the respective publications. System-level results are not automatically evidence of conditions on individual feeders. Simulations and scenarios are distinguished from observed system operation.

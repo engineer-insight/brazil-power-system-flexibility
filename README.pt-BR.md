@@ -38,6 +38,12 @@ Os temas delimitam o escopo de investigação e não representam estudos necessa
 | [A era da eletricidade exige olhar além da energia média](https://megawhat.uol.com.br/opiniao-da-comunidade/a-era-da-eletricidade-exige-olhar-alem-da-energia-media/) | Artigo público, *MegaWhat*, 2026. |
 | [Pesquisa em andamento · SIN](https://github.com/engineer-insight/engineer-insight/blob/main/research/sin-operational-regimes/README.pt-BR.md) | Escopo público; manuscrito reservado. |
 
+## Curtailment, usinas Tipo III e coordenação da distribuição
+
+A linha inclui investigações de cortes de geração eólica e solar, valoração econômica com referência ao PLD e padrões de geração de ativos Tipo III em eventos de 2026. Os cálculos publicados pelo Valor Econômico em 06/05/2026 foram repercutidos pelo [GESEL/UFRJ](https://gesel.ie.ufrj.br/ife/ife-diario-6406/); a análise autoral [Quando a operação atravessa a fronteira da distribuição](https://axionnenergia.com/leituras/operacao-sin-fronteira-distribuicao), de 26/08/2026, trata da observabilidade e coordenação dos recursos conectados à distribuição.
+
+[Registro metodológico, aplicações, fontes e repercussão](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/curtailment-and-distribution.pt-BR.md). Os padrões de queda de geração são evidências exploratórias e não comprovam isoladamente comandos de corte ou causas elétricas específicas.
+
 ## Evidências e prática analítica
 
 A pesquisa utiliza informações públicas do ONS e da CCEE. As referências às bases, datas, definições e limitações de cada estudo são documentadas junto às respectivas publicações. Resultados sistêmicos não constituem automaticamente evidência sobre alimentadores individuais. Simulações e cenários são diferenciados da operação observada.
