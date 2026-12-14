@@ -6,6 +6,15 @@
 
 How can flexibility help reconcile the changing timing of electricity demand and generation with the physical and economic constraints of Brazil's interconnected power system? This research area connects system operation, renewable integration and demand-side resources, with attention to the differences between system-wide and local network conditions.
 
+## Findings and implications
+
+- **8.17 TWh** of restricted generation in January–April 2026, with an indicative PLD-based economic valuation of **BRL 1.34 billion**, in an ONS-based analysis reported by Valor Econômico in May. This is not realized financial loss.
+- In an exploratory analysis of **1,092 Type III plants** during the 7 June and 23 August 2026 events, 99 showed recurring generation-drop patterns. Recurrence does not establish an electrical cause or a curtailment instruction.
+
+**Practical implication:** the value of flexibility depends on when and where it can respond to constraints. This evidence informs generation-risk assessment, distribution observability and the evaluation of storage and demand-response opportunities.
+
+[Public references and limitations](#curtailment-type-iii-plants-and-distribution-coordination)
+
 ## Professional and consulting context
 
 I have worked in Brazil's electricity sector since June 2014 (nearly 13 years of experience as of December 2026), including more than a decade at **GV Energy / ENGIE Soluções (2014–2025)** and independent consulting through **AXIONN since 2025**.
