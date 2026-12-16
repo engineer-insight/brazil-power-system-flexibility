@@ -1,6 +1,6 @@
-# Brazilian power-system operation and flexibility
+# ![Brazilian power-system operation and flexibility | Felipe Figueiró](./assets/header-en.svg)
 
-**Felipe Figueiró** · Electrical engineer and energy consultant · [ORCID](https://orcid.org/0009-0004-5838-2555)
+Brazil’s National Interconnected System · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
 [Português](./README.pt-BR.md) · **English** · [Research portfolio](https://github.com/engineer-insight) · [Citation guide](./CITATION.md)
 
