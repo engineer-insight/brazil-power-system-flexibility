@@ -1,12 +1,12 @@
 {
-  "version": "1.2.1",
+  "version": "1.2.2",
   "date": "2026-12-29",
-  "branch": "game/v1.2.1",
+  "branch": "game/v1.2.2",
   "publishedBranch": "gh-pages",
   "previous": {
-    "version": "1.2.0",
-    "branch": "game/v1.2.0",
-    "commit": "abaa040bce9e44faff9b1a7b40f30468b89d382c"
+    "version": "1.2.1",
+    "branch": "game/v1.2.1",
+    "commit": "a8b7d50ed53bbd5ed3fdb323edf158da8364691d"
   },
   "defaultLanguage": "pt-BR",
   "languages": [
@@ -34,8 +34,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CHANGELOG.md": {
-      "bytes": 14563,
-      "sha256": "a58e5d275d9894ce6393f795fe13100a8fdcd6118d0a1f1c4fbe49949a8a6db1"
+      "bytes": 15725,
+      "sha256": "db7ca28051ec66235c8972037981737fc8940c39b5476dc45777000cd48fd8b0"
     },
     "README.md": {
       "bytes": 9684,
@@ -58,16 +58,16 @@
       "sha256": "b2c9f12e1b789e39cc187b509ecd771cc01c0cfdb8fd1a5592e964bad391517e"
     },
     "en/index.html": {
-      "bytes": 936683,
-      "sha256": "dd817254a4a704eea89d5f19baf5565517099b54a231b1fea6822d2215415475"
+      "bytes": 936822,
+      "sha256": "a49f8a200a360a469ad9343060117da1760f4e51c1c96f9ef76cd8e91dc93011"
     },
     "index.html": {
-      "bytes": 936668,
-      "sha256": "788d2d3f31f15bf2b62abd7749c8ceabf9199a1584a5545a2eb20e80f9fa8ed5"
+      "bytes": 936808,
+      "sha256": "5129860536ef207f7f2e68f47effe386529bd3becd52eb7bfd8c819f423b502d"
     },
     "verify.cjs": {
-      "bytes": 14182,
-      "sha256": "3ab0e3763fe6a35b3bdbbb2e750673313775ef6551c5e79cda7c22374cb37a11"
+      "bytes": 14715,
+      "sha256": "37cf9bf2f2773db74a601b9d7df100eddae03bb260c8be71315fcffa47250b1d"
     }
   },
   "city": {

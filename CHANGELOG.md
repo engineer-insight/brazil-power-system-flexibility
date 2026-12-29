@@ -2,10 +2,11 @@
 
 [Jogar](https://engineer-insight.github.io/brazil-power-system-flexibility/) · [Desafio do dia](https://engineer-insight.github.io/brazil-power-system-flexibility/#daily) · [English guide](./en/README.md) · [Daily Challenge](https://engineer-insight.github.io/brazil-power-system-flexibility/en/#daily)
 
-O site acompanha o ramo `gh-pages`. Os ramos `game/v1.0.0`, `game/v1.1.0`, `game/v1.1.1`, `game/v1.2.0` e `game/v1.2.1` preservam as versões do jogo. Cada publicação corresponde a um commit. A numeração começa com a última versão anterior ao rodízio do SIN.
+O site acompanha o ramo `gh-pages`. Os ramos `game/v1.0.0`, `game/v1.1.0`, `game/v1.1.1`, `game/v1.2.0`, `game/v1.2.1` e `game/v1.2.2` preservam as versões do jogo. Cada publicação corresponde a um commit. A numeração começa com a última versão anterior ao rodízio do SIN.
 
 | Versão de 29/12/2026 | Mudança |
 | --- | --- |
+| [v1.2.2](https://github.com/engineer-insight/brazil-power-system-flexibility/tree/game/v1.2.2) | Agradecimentos abertos por padrão e reconhecimento das conversas com Edvaldo Santana. |
 | [v1.2.1](https://github.com/engineer-insight/brazil-power-system-flexibility/tree/game/v1.2.1) | Agradecimentos aos três professores em português e inglês. |
 | [v1.2.0](https://github.com/engineer-insight/brazil-power-system-flexibility/tree/game/v1.2.0) | Carga líquida positiva e mínimo de geração convencional na cidade simulada. Tutorial, gráfico e balanço revisados nos dois idiomas. |
 | [v1.1.1](https://github.com/engineer-insight/brazil-power-system-flexibility/tree/game/v1.1.1) | Referência de 0 MW, tutorial e instrução de carga da bateria em português e inglês. |
@@ -14,9 +15,13 @@ O site acompanha o ramo `gh-pages`. Os ramos `game/v1.0.0`, `game/v1.1.0`, `game
 | [Versão bilíngue](https://github.com/engineer-insight/brazil-power-system-flexibility/commit/4a92a22ad145df2559cd5a5c5b6480171e1a20e5) | Inclusão do inglês e do link de autoria, com português como padrão. |
 | [Primeira publicação](https://github.com/engineer-insight/brazil-power-system-flexibility/commit/b1b334207a8c111c024c51daac3092eb8d7c21d3) | Jogo, guia interativo, treinos e desafios. |
 
+## v1.2.2 • Agradecimentos abertos por padrão
+
+Ao entrar em **Modelo, regras e referências**, o jogador já encontra os [Agradecimentos](https://engineer-insight.github.io/brazil-power-system-flexibility/#agradecimentos) abertos, com o mesmo destaque para Mario Daher, Géremi Dranka e Edvaldo Santana. O texto sobre Edvaldo Santana reconhece as conversas sobre os cortes de geração e seus efeitos para o consumidor, além do artigo que inspirou a sátira. A mudança vale para os dois idiomas e preserva as regras do jogo.
+
 ## v1.2.1 • Agradecimentos
 
-A seção **Modelo, regras e referências** agora inclui [Agradecimentos](https://engineer-insight.github.io/brazil-power-system-flexibility/#agradecimentos) a Mario Daher, Géremi Dranka e Edvaldo Santana. A seção fica recolhida na navegação normal. O link direto abre os créditos. Mantivemos a referência ao artigo de Edvaldo Santana junto à sátira. A atualização preserva a tela inicial, a partida, os cenários do SIN, a pontuação e o ranking.
+A seção **Modelo, regras e referências** agora inclui [Agradecimentos](https://engineer-insight.github.io/brazil-power-system-flexibility/#agradecimentos) a Mario Daher, Géremi Dranka e Edvaldo Santana. Na v1.2.1, a seção ficava recolhida na navegação normal e o link direto abria os créditos. Mantivemos a referência ao artigo de Edvaldo Santana junto à sátira. A atualização preserva a tela inicial, a partida, os cenários do SIN, a pontuação e o ranking.
 
 ## v1.2.0 • Geração convencional mínima
 
@@ -95,7 +100,9 @@ O intervalo medido pelo navegador também inclui a apresentação da primeira te
 
 ## English
 
-Version 1.2.1 adds [Acknowledgments](https://engineer-insight.github.io/brazil-power-system-flexibility/en/#acknowledgments) to Mario Daher, Géremi Dranka and Edvaldo Santana under **Model, rules and sources**. The section stays collapsed until opened. This update leaves gameplay, SIN data, scoring and the leaderboard unchanged.
+Version 1.2.2 shows [Acknowledgments](https://engineer-insight.github.io/brazil-power-system-flexibility/en/#acknowledgments) expanded by default under **Model, rules and sources**, giving the three professors equal prominence in both languages. The note for Edvaldo Santana now recognizes conversations about curtailment and its impact on consumers as well as the article that inspired the satire.
+
+Version 1.2.1 adds [Acknowledgments](https://engineer-insight.github.io/brazil-power-system-flexibility/en/#acknowledgments) to Mario Daher, Géremi Dranka and Edvaldo Santana under **Model, rules and sources**. In that version, the section was collapsed by default. This update leaves gameplay, SIN data, scoring and the leaderboard unchanged.
 
 Version 1.2.0 keeps fictional net load positive. The dotted line now marks minimum conventional generation of 25 MW in the fictional city. The simulation adds 25 MW to both gross demand and fixed output. Adjustable hydro and thermal plants supply extra power. At noon, net load is 15 MW and charging absorbs the 10 MW difference. The fixed block is now part of the power balance, energy totals, replay, tutorial and guide. Percentages based on total demand, and the associated bonuses, may change. Earlier records are retained. The SIN Daily Challenge has no artificial minimum.
 
