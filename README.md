@@ -76,4 +76,6 @@ Fora do Desafio do dia, o jogo usa uma cidade fictícia e dias simulados das 8h 
 
 **Para saber mais** · [CAISO — curva do pato](https://www.caiso.com/Documents/FlexibleResourcesHelpRenewables_FastFacts.pdf) · [ONS — gestão de excedentes](https://www.ons.org.br/Paginas/faq_curtailment.aspx) · [EIA — potência e duração de baterias](https://www.eia.gov/todayinenergy/detail.php?id=51798). Referências consultadas em 29/12/2026.
 
+[Agradecimentos](https://engineer-insight.github.io/brazil-power-system-flexibility/#agradecimentos) · Mario Daher · Géremi Dranka · Edvaldo Santana
+
 Criação e concepção de [Felipe Figueiró](https://github.com/engineer-insight). A sátira dialoga com o artigo “Você é o ‘pato’ do setor elétrico”, de Edvaldo Santana, no Valor Econômico. Arte e trilha originais. Tipografia DM Sans sob SIL Open Font License 1.1, incluída no HTML.

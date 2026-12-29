@@ -76,4 +76,6 @@ Outside the Daily Challenge, each day runs from 08:00 to 20:00 and starts with f
 
 [CAISO · The duck curve](https://www.caiso.com/Documents/FlexibleResourcesHelpRenewables_FastFacts.pdf) · [ONS · Managing surplus energy (Portuguese)](https://www.ons.org.br/Paginas/faq_curtailment.aspx) · [EIA · Battery power and duration](https://www.eia.gov/todayinenergy/detail.php?id=51798). Accessed December 29, 2026.
 
+[Acknowledgments](https://engineer-insight.github.io/brazil-power-system-flexibility/en/#acknowledgments) · Mario Daher · Géremi Dranka · Edvaldo Santana
+
 Game concept and design by [Felipe Figueiró](https://github.com/engineer-insight). The satire draws on Edvaldo Santana’s article “Você é o ‘pato’ do setor elétrico” in Valor Econômico. Original artwork and soundtrack. DM Sans is distributed under the SIL Open Font License 1.1 included in the HTML.

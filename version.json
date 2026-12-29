@@ -1,12 +1,12 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "date": "2026-12-29",
-  "branch": "game/v1.2.0",
+  "branch": "game/v1.2.1",
   "publishedBranch": "gh-pages",
   "previous": {
-    "version": "1.1.1",
-    "branch": "game/v1.1.1",
-    "commit": "f2df3f248ebb767133d9b93ed79f458561b6d0dc"
+    "version": "1.2.0",
+    "branch": "game/v1.2.0",
+    "commit": "abaa040bce9e44faff9b1a7b40f30468b89d382c"
   },
   "defaultLanguage": "pt-BR",
   "languages": [
@@ -34,12 +34,12 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CHANGELOG.md": {
-      "bytes": 13561,
-      "sha256": "23540ed0dc642c9a6313e1889180977ee6b66c0d3aa01f9205ddb912c9bbe74f"
+      "bytes": 14563,
+      "sha256": "a58e5d275d9894ce6393f795fe13100a8fdcd6118d0a1f1c4fbe49949a8a6db1"
     },
     "README.md": {
-      "bytes": 9530,
-      "sha256": "b7e5fc57580ed9f159bc2eb8848e9f42eae6f883de033b61413131e50b4f74b6"
+      "bytes": 9684,
+      "sha256": "8512c5aa3d89beab3973a87e21f661f7c0683f1671edd74f7a362db2b253b4c7"
     },
     "capa.jpg": {
       "bytes": 100541,
@@ -50,24 +50,24 @@
       "sha256": "5c8c3c9abfe9a5d49919dd0f7e1a48162f7da97e306049504f9fee97b91fa76e"
     },
     "en/README.md": {
-      "bytes": 8960,
-      "sha256": "31134fe05b782fe8c96cecfb81530e196ff13ad42e7495fefe455dfa5083ca35"
+      "bytes": 9119,
+      "sha256": "9caa7c80aafa982f9386076349668d1901a96dfdfe34e801e3b1e0d0dc78b294"
     },
     "en/capa.jpg": {
       "bytes": 176370,
       "sha256": "b2c9f12e1b789e39cc187b509ecd771cc01c0cfdb8fd1a5592e964bad391517e"
     },
     "en/index.html": {
-      "bytes": 935334,
-      "sha256": "b10b46397b8ca1b0b1bd9ae405a3ee6ca475c6c61559b5ef60d1df97829dad08"
+      "bytes": 936683,
+      "sha256": "dd817254a4a704eea89d5f19baf5565517099b54a231b1fea6822d2215415475"
     },
     "index.html": {
-      "bytes": 935341,
-      "sha256": "c0713df343921f7f85c132a094fc10245f7deea7feed74ee001c10931e650ca5"
+      "bytes": 936668,
+      "sha256": "788d2d3f31f15bf2b62abd7749c8ceabf9199a1584a5545a2eb20e80f9fa8ed5"
     },
     "verify.cjs": {
-      "bytes": 13003,
-      "sha256": "181a9831ac6f514ed63d8c17aab000a9eeae9a6930c35f11cdeca7ae2e24e2e2"
+      "bytes": 14182,
+      "sha256": "3ab0e3763fe6a35b3bdbbb2e750673313775ef6551c5e79cda7c22374cb37a11"
     }
   },
   "city": {

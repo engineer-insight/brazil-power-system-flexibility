@@ -76,6 +76,23 @@ function verify() {
   });
 
   for (const file of ['index.html', 'en/index.html']) {
+    test(file + ' • localized acknowledgments, direct links and article credit', () => {
+      const html = checked(file), en = file.startsWith('en/');
+      const readme = checked(en ? 'en/README.md' : 'README.md');
+      const title = en ? 'Acknowledgments' : 'Agradecimentos';
+      const anchor = en ? '#acknowledgments' : '#agradecimentos';
+      const credits = html.split('<details class="credits">');
+      assert.equal(credits.length, 2);
+      const panel = credits[1].split('</details>')[0];
+      assert.ok(panel.startsWith('<summary>' + title + '</summary>'));
+      const names = [...panel.matchAll(/<strong>([^<]+)<\/strong>/g)].map(m => m[1]);
+      assert.deepEqual(names, ['Mario Daher', 'Géremi Dranka', 'Edvaldo Santana']);
+      for (const name of names) assert.ok(readme.includes(name));
+      for (const term of en ? ['World Cup','power system flexibility','Who foots the bill?'] :
+        ['Copa do Mundo','flexibilidade dos sistemas elétricos','Quem paga o pato?']) assert.ok(panel.includes(term));
+      assert.ok(html.includes(anchor) && readme.includes(anchor));
+      assert.ok(html.includes('Você é o ‘pato’ do setor elétrico'));
+    });
     test(file + ' • positive net load at hourly knots and event boundaries', () => {
       const E=loadEngine(file);
       for (const day of E.scenarios) {
@@ -132,7 +149,7 @@ function verify() {
     test(file + ' • 25 MW minimum, signed battery power and second-round prompts', () => {
       const E = loadEngine(file), en = file.startsWith('en/');
       const html = checked(file), code = html.match(/<script>([\s\S]*?)<\/script>/)[1];
-      assert.ok(html.includes('name="game-version" content="1.2.0"'));
+      assert.ok(html.includes('name="game-version" content="1.2.1"'));
       assert.ok(code.includes("units=minimum+' MW'")&&code.includes('Y(minimum)'));
       assert.ok(code.includes(en?'minimum conventional generation':'mínimo de geração convencional'));
       const begin = code.indexOf('const floorMessages='), end = code.indexOf('function hud()', begin);
