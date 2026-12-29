@@ -1,12 +1,12 @@
 {
-  "version": "1.1.1",
+  "version": "1.2.0",
   "date": "2026-12-29",
-  "branch": "game/v1.1.1",
+  "branch": "game/v1.2.0",
   "publishedBranch": "gh-pages",
   "previous": {
-    "version": "1.1.0",
-    "branch": "game/v1.1.0",
-    "commit": "416d6dba205b08d5a9bd97436fb4b15a073f8c59"
+    "version": "1.1.1",
+    "branch": "game/v1.1.1",
+    "commit": "f2df3f248ebb767133d9b93ed79f458561b6d0dc"
   },
   "defaultLanguage": "pt-BR",
   "languages": [
@@ -34,12 +34,12 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CHANGELOG.md": {
-      "bytes": 9758,
-      "sha256": "ce4698ce9d02e609864d4875ea58f8108194d048f9f6d8096bea041040d2098e"
+      "bytes": 13561,
+      "sha256": "23540ed0dc642c9a6313e1889180977ee6b66c0d3aa01f9205ddb912c9bbe74f"
     },
     "README.md": {
-      "bytes": 8887,
-      "sha256": "d8b26c06352b4855824fb868a323db013b212b9112aa12b6cb7d3189d305d558"
+      "bytes": 9530,
+      "sha256": "b7e5fc57580ed9f159bc2eb8848e9f42eae6f883de033b61413131e50b4f74b6"
     },
     "capa.jpg": {
       "bytes": 100541,
@@ -50,24 +50,40 @@
       "sha256": "5c8c3c9abfe9a5d49919dd0f7e1a48162f7da97e306049504f9fee97b91fa76e"
     },
     "en/README.md": {
-      "bytes": 8283,
-      "sha256": "467b07245a26cca2acd678c843482cc1fd6bf468d7b6d645b586b50d69aceca9"
+      "bytes": 8960,
+      "sha256": "31134fe05b782fe8c96cecfb81530e196ff13ad42e7495fefe455dfa5083ca35"
     },
     "en/capa.jpg": {
       "bytes": 176370,
       "sha256": "b2c9f12e1b789e39cc187b509ecd771cc01c0cfdb8fd1a5592e964bad391517e"
     },
     "en/index.html": {
-      "bytes": 932329,
-      "sha256": "fc69cb5735d6f9099d9b3b0a1c24f7350d5b80eeebf4a25302a87d72e0dc5e61"
+      "bytes": 935334,
+      "sha256": "b10b46397b8ca1b0b1bd9ae405a3ee6ca475c6c61559b5ef60d1df97829dad08"
     },
     "index.html": {
-      "bytes": 932192,
-      "sha256": "7f5326bc3d8b39b0054baf461d679aaeaad4aab887c49ca867d60ffddf03e7b9"
+      "bytes": 935341,
+      "sha256": "c0713df343921f7f85c132a094fc10245f7deea7feed74ee001c10931e650ca5"
     },
     "verify.cjs": {
-      "bytes": 10113,
-      "sha256": "2f3e59d0e50ce56b7a8accdc4c9fe6de6a7fa7b065797e45bc97c9dc60a3333d"
+      "bytes": 13003,
+      "sha256": "181a9831ac6f514ed63d8c17aab000a9eeae9a6930c35f11cdeca7ae2e24e2e2"
     }
+  },
+  "city": {
+    "conventionalMinimumMW": 25,
+    "adjustableHydroIncludesMinimum": false,
+    "greenTarget": "gross demand minus available solar before curtailment",
+    "modeledHours": [
+      8,
+      20
+    ],
+    "round2": {
+      "seconds": 25,
+      "adjustableHydroMaxMW": 28,
+      "batteryPowerMW": 12,
+      "batteryCapacityMWh": 34
+    },
+    "appliesToSIN": false
   }
 }

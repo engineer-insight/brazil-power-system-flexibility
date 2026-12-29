@@ -4,7 +4,7 @@
 
 [![Balance the Duck Curve, a game by Felipe Figueiró](./capa.jpg)](https://engineer-insight.github.io/brazil-power-system-flexibility/en/)
 
-At noon, solar power alone exceeds the city’s demand. At 17:00, even with the hydro plant at full output, the city is 9 MW short. How would you use the five hours in between?
+At noon, the city needs 15 MW beyond solar, but conventional plants must keep generating at least 25 MW. By 17:00, even with hydro at full power, the system is 9 MW short. How would you use the battery?
 
 ## Daily Challenge · Brazil’s power grid
 
@@ -34,9 +34,11 @@ Select **Play now**. Tap **−** or **+** to change the hydro target by 0.5 MW. 
 
 Each round ends with a recap. The next round starts in eight seconds. Choose **Pause** for more reading time or **Start now** to continue. In Survival round two, hydro tops out at 28 MW. Select **Charge** to store surplus energy and **Discharge** to cover a shortfall. The battery can offset a change in hydro output, keeping the dot on the curve. Watch battery power in MW and stored energy in MWh. Avoidable solar curtailment can cost lives even when demand is met.
 
-**Why does the duck stop at 0 MW?** The horizontal dotted line marks zero. The gold trail traces the path of the dot. In the second round, the dot under the duck represents hydro output plus battery discharge minus charging power. Hydro can only drop to zero. When the green line dips below zero, available solar exceeds demand. Tap **Charge** to absorb the surplus. For example, with hydro at zero and the battery charging at 5 MW, the dot shows −5 MW. The city is still using electricity.
+**Why does the duck stop at the dotted line?** In this fictional city, conventional plants must keep generating at least **25 MW**. The dotted line marks that minimum. The hydro control adjusts extra power above it. In round 2, the dot under the duck shows the fixed 25 MW plus flexible hydro and battery discharge, minus battery charging. The gold trail follows the dot.
 
-The second-round battery can absorb up to **12 MW** and store up to **34 MWh**. The model curtails solar power it cannot absorb at that instant with hydro at zero. The green line still shows demand minus available solar before curtailment. The game accounts for this limit when scoring your moves.
+If the green line dips below the conventional minimum, reduce hydro and tap **Charge**. In the noon exercise, the city needs 59 MW and 44 MW of solar is available. That leaves a positive net load of 15 MW. The battery absorbs the 10 MW difference, so the dot drops to 15 MW while the plants keep producing 25 MW. With the battery idle and hydro turned all the way down, the model instead curtails 10 MW of solar, using 34 MW.
+
+In round 2 the battery can take up to **12 MW** and store up to **34 MWh**. Remaining surplus is curtailed from solar. The green target uses available solar before curtailment. Survival excludes the portion that is unavoidable at minimum generation given the battery’s current state. The 25 MW minimum is a teaching assumption for the fictional city only. It does not apply to the historical SIN curves in the Daily Challenge.
 
 Select **Practice** to try the same day again with a different strategy.
 
@@ -50,13 +52,13 @@ Select **Practice** to try the same day again with a different strategy.
 
 In **Store the Sun**, the green line shows net load, defined here as demand minus available solar power.
 
-| Time | Demand | Solar available | Net load |
-| --- | ---: | ---: | ---: |
-| 12:00 | 34 MW | 44 MW | −10 MW |
-| 15:00 | 38 MW | 26 MW | 12 MW |
-| 17:00 | 39 MW | 2 MW | 37 MW |
+| Time | Demand | Solar available | Net load | How to balance |
+| --- | ---: | ---: | ---: | --- |
+| 12:00 | 59 MW | 44 MW | 15 MW | Charge at 10 MW with conventional output at its minimum. |
+| 15:00 | 63 MW | 26 MW | 37 MW | Add 12 MW of hydro to the fixed 25 MW. |
+| 17:00 | 64 MW | 2 MW | 62 MW | Combine the fixed 25 MW, 28 MW of hydro and 9 MW from storage. |
 
-Demand grows by 5 MW while solar availability drops by 42 MW. Net load rises by **47 MW in five hours**, an average ramp of 9.4 MW per hour. At 17:00 hydro can supply at most 28 MW. The battery can deliver up to 12 MW, enough to cover the 9 MW gap at that moment. How long it can keep going depends on stored energy and discharge efficiency.
+Demand grows by 5 MW while solar availability drops by 42 MW. Net load rises by **47 MW in five hours**, an average ramp of 9.4 MW per hour. At 17:00, fixed generation and hydro together can supply up to 53 MW. The battery can deliver up to 12 MW, enough to cover the 9 MW gap at that moment. How long it can keep going depends on stored energy and discharge efficiency.
 
 After a run, compare solar curtailment, unserved energy and surplus after curtailment over the same time interval. You can replay the same scenario or share a link to let another person try it. Your history stays in your browser.
 

@@ -4,7 +4,7 @@
 
 [![Equilibre a Curva do Pato, jogo de Felipe Figueiró](./capa.jpg)](https://engineer-insight.github.io/brazil-power-system-flexibility/)
 
-Ao meio-dia, a cidade tem mais sol do que precisa. Às 17h, mesmo com a hidrelétrica no máximo, ainda faltam 9 MW. O que você faria nas cinco horas entre esses dois momentos?
+Ao meio-dia, faltam 15 MW para a solar atender a cidade. As usinas convencionais precisam manter pelo menos 25 MW. Às 17h, mesmo com a hidro no máximo, ainda faltam 9 MW. Como você usaria a bateria?
 
 ## Desafio do dia · SIN
 
@@ -34,9 +34,11 @@ Em **Jogar agora**, ajuste a hidrelétrica com **−** e **+** ou com as setas d
 
 Ao concluir uma rodada, leia o resumo. A próxima começa em oito segundos. Escolha **Pausar** para ler com calma ou **Começar agora** para avançar. Na segunda rodada de Sobrevivência, a hidro fica limitada a 28 MW. Use **Carregar** quando houver sobra e **Entregar** quando faltar potência. A bateria pode compensar um ajuste da hidro e manter o ponto na linha. Confira o fluxo em MW e o estoque em MWh. Um corte solar evitável pode custar chances mesmo com a demanda atendida.
 
-**Por que o pato para em 0 MW?** A linha horizontal pontilhada marca o zero. O rastro dourado mostra sua trajetória. Na segunda rodada, o ponto sob o pato representa a geração da hidro mais a descarga da bateria menos a potência de recarga. A hidro só pode descer até zero. Se a curva verde ficar abaixo do pontilhado, a solar disponível supera o consumo. Toque em **Carregar** para absorver a sobra. Com a hidro zerada e a bateria absorvendo 5 MW, por exemplo, o ponto vai a −5 MW. A cidade continua consumindo energia.
+**Por que o pato para no pontilhado?** Na cidade simulada, as usinas convencionais precisam manter pelo menos **25 MW**. A linha pontilhada indica esse mínimo. O controle da hidro ajusta uma parcela adicional de geração. Na segunda rodada, o ponto sob o pato mostra os 25 MW fixos mais a hidro flexível e a descarga da bateria, descontada a potência de recarga. O rastro dourado segue o ponto.
 
-Na segunda rodada, a bateria absorve até **12 MW** e armazena até **34 MWh**. Com a hidro zerada, o jogo corta a parcela da solar que a bateria não consegue absorver naquele instante. A curva verde continua mostrando o consumo menos a solar disponível antes do corte. O cálculo dos pontos considera esse limite.
+Se a curva verde cair abaixo do mínimo, reduza a hidro e toque em **Carregar**. No exemplo do meio-dia, a cidade consome 59 MW e há 44 MW de solar disponível. A carga líquida é positiva, de 15 MW. A bateria absorve a diferença de 10 MW, então o ponto desce a 15 MW enquanto a geração convencional segue em 25 MW. Com a bateria em repouso e a hidro flexível zerada, o jogo corta 10 MW de solar e aproveita 34 MW.
+
+Na segunda rodada a bateria absorve até **12 MW** e armazena até **34 MWh**. Se ainda houver sobra, o jogo corta geração solar. A curva verde considera a solar disponível antes do corte. Em Sobrevivência, o desvio que custa chances desconsidera a parcela inevitável no mínimo de geração, dado o estado atual da bateria. Os 25 MW são uma hipótese didática da cidade fictícia. O Desafio do dia com curvas históricas do SIN não usa esse limite.
 
 Em **Treinar**, experimente cada decisão com mais tempo.
 
@@ -50,13 +52,13 @@ Em **Treinar**, experimente cada decisão com mais tempo.
 
 No treino **Guarde o sol**, a curva verde representa a carga líquida, calculada pela diferença entre a demanda e a potência solar disponível.
 
-| Hora | Demanda | Solar disponível | Carga líquida |
-| --- | ---: | ---: | ---: |
-| 12h | 34 MW | 44 MW | −10 MW |
-| 15h | 38 MW | 26 MW | 12 MW |
-| 17h | 39 MW | 2 MW | 37 MW |
+| Hora | Demanda | Solar disponível | Carga líquida | Como equilibrar |
+| --- | ---: | ---: | ---: | --- |
+| 12h | 59 MW | 44 MW | 15 MW | Carregar a bateria a 10 MW com a geração no mínimo. |
+| 15h | 63 MW | 26 MW | 37 MW | Somar 12 MW de hidro aos 25 MW fixos. |
+| 17h | 64 MW | 2 MW | 62 MW | Usar 25 MW fixos, 28 MW de hidro e 9 MW da bateria. |
 
-A demanda aumenta 5 MW e a disponibilidade solar cai 42 MW. A carga líquida sobe **47 MW em cinco horas**, uma rampa média de 9,4 MW por hora. Às 17h, a hidro fornece no máximo 28 MW. A bateria pode entregar até 12 MW, mas por quanto tempo consegue cobrir a diferença de 9 MW? Isso depende da energia guardada, medida em MWh, e das perdas na descarga.
+A demanda aumenta 5 MW e a disponibilidade solar cai 42 MW. A carga líquida sobe **47 MW em cinco horas**, uma rampa média de 9,4 MW por hora. Às 17h, os 25 MW fixos e os 28 MW da hidro somam 53 MW. A bateria pode entregar até 12 MW, mas por quanto tempo consegue cobrir a diferença de 9 MW? Isso depende da energia guardada, medida em MWh, e das perdas na descarga.
 
 No fim, abra **Ver balanço e desempenho**. Compare o corte de geração solar, a energia não atendida e o excedente após o corte em tentativas de mesma duração. Nas corridas, **Repetir o mesmo cenário** permite mudar a estratégia sem mudar as condições. Para desafiar outra pessoa, copie o link no balanço da corrida. O histórico fica no navegador.
 

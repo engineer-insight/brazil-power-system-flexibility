@@ -76,13 +76,66 @@ function verify() {
   });
 
   for (const file of ['index.html', 'en/index.html']) {
-    test(file + ' • 0 MW, signed battery power and second-round prompts', () => {
+    test(file + ' • positive net load at hourly knots and event boundaries', () => {
+      const E=loadEngine(file);
+      for (const day of E.scenarios) {
+        near(day.config.conventionalMin,25);
+        for (let i=0;i<13;i++) {
+          const f=E.sample(day.id,day.duration*i/12);
+          assert.ok(f.residual>0);
+          near(f.residual,f.demand-f.solar);
+        }
+      }
+      for (const variant of ['classic','solar','dry']) for (const round of [1,2,3,4,6,8,10,18,32]) {
+        for (const seed of [0,1,23,87,663,20261229,4294967295]) {
+          const state=E.createRushState(round,3,seed,variant), day=E.getScenario(state);
+          const times=day.hours.map((_,i)=>day.duration*i/12);
+          for (const event of day.events) {
+            times.push(event.time,event.time+event.rampIn,event.time+event.duration-event.rampOut,event.time+event.duration);
+          }
+          for (const t of times) {
+            const f=E.sample(state,t);
+            near(f.conventionalMin,25);
+            near(f.residual,f.demand-f.solar);
+            near(f.flexTarget,f.residual-f.conventionalMin);
+            assert.ok(f.residual>0);
+          }
+        }
+      }
+    });
+    test(file + ' • tutorial, curtailment, storage and fixed energy', () => {
+      const E=loadEngine(file);
+      for(const [id,h,load,sun,net,flex] of [
+        ['equilibrio',8,53,4,49,24],['equilibrio',9,55,9,46,21],
+        ['bateria',12,59,44,15,-10],['bateria',15,63,26,37,12],['bateria',17,64,2,62,37]
+      ]) {
+        const f=E.sample(id,E.getScenario(id).duration*(h-8)/12);
+        near(f.demand,load);near(f.solar,sun);near(f.residual,net);near(f.flexTarget,flex);
+      }
+      const start=E.start(E.createState('bateria'));
+      const noon={...start,hour:12,elapsed:30,hydroPower:0,hydroTarget:0};
+      const idle=E.inspect(noon);
+      near(idle.curtailed,10);near(idle.solarUsed,34);near(idle.supply,59);
+      const charging=E.setControl(noon,{batteryMode:'charge'});
+      for (const hydro of [0,1]) {
+        const f=E.inspect({...charging,hydroPower:hydro,hydroTarget:hydro});
+        near(f.conventionalMin+f.hydro+f.battery,15);
+        near(f.supply,69+hydro);near(f.consumption,f.supply);
+        near(f.charge,10+hydro);near(f.curtailed,0);
+      }
+      const next=E.step(charging,.25);
+      near(next.totals.conventionalMin,next.lastFlow.dtHours*25);
+      near(next.batteryEnergy-charging.batteryEnergy,.95*next.lastFlow.dtHours*10);
+      const full=E.inspect({...charging,batteryEnergy:34});
+      near(full.curtailed,10);near(full.unavoidableCut,10);near(full.charge,0);
+    });
+    test(file + ' • 25 MW minimum, signed battery power and second-round prompts', () => {
       const E = loadEngine(file), en = file.startsWith('en/');
       const html = checked(file), code = html.match(/<script>([\s\S]*?)<\/script>/)[1];
-      assert.ok(html.includes('name="game-version" content="1.1.1"'));
-      assert.ok(code.includes("fillText('0 MW'"));
-      assert.ok(code.includes(en?'dotted 0 MW line':'linha pontilhada de 0 MW'));
-      const begin = code.indexOf('const zeroMessages='), end = code.indexOf('function hud()', begin);
+      assert.ok(html.includes('name="game-version" content="1.2.0"'));
+      assert.ok(code.includes("units=minimum+' MW'")&&code.includes('Y(minimum)'));
+      assert.ok(code.includes(en?'minimum conventional generation':'mínimo de geração convencional'));
+      const begin = code.indexOf('const floorMessages='), end = code.indexOf('function hud()', begin);
       assert.ok(begin > 0 && end > begin);
       const ctx = {E, tr:(pt,eng)=>en?eng:pt};
       vm.runInNewContext(code.slice(begin, end), ctx, {timeout:1000});
@@ -93,7 +146,7 @@ function verify() {
         const stop = (hour-8)*duration/12;
         for (let step=0; state.elapsed<stop-1e-8; step++) {
           assert.ok(step<2000 && state.status==='running');
-          state = E.step(E.setControl(state,{hydroTarget:Math.max(0,E.inspect(state).residual),batteryMode}),Math.min(E.fixedStep,stop-state.elapsed));
+          state = E.step(E.setControl(state,{hydroTarget:Math.max(0,E.inspect(state).flexTarget),batteryMode}),Math.min(E.fixedStep,stop-state.elapsed));
         }
         assert.equal(state.status,'running');
         near(state.hour,hour);
@@ -101,23 +154,23 @@ function verify() {
       }
       const guide = state => {
         Object.assign(ctx,{s:state,f:E.inspect(state),day:E.getScenario(state)});
-        return ctx.zeroMessage();
+        return ctx.floorMessage();
       };
       const cue = en?'Tap Charge':'Toque em Carregar';
       const noon = stateAt(12), f = E.inspect(noon), message = guide(noon);
       near(f.hydro,0);
       near(f.battery,0);
-      assert.ok(f.residual < -10 && f.danger.active);
+      assert.ok(f.residual>0 && f.residual<15 && f.danger.active);
       assert.equal(message[0],cue);
-      assert.match(message[1],/0 MW/);
+      assert.match(message[1],/25 MW/);
       assert.equal(ctx.cueText(),cue);
       const clear = E.setControl(noon,{batteryMode:'charge'}), g = E.inspect(clear);
       assert.notEqual(guide(clear)[0],cue);
-      near(g.hydro+g.battery,g.residual);
-      near(g.charge+g.demand,g.solarUsed);
+      near(g.conventionalMin+g.hydro+g.battery,g.residual);
+      near(g.charge+g.demand,g.conventionalMin+g.solarUsed);
       assert.ok(E.step(clear,E.fixedStep).batteryEnergy>clear.batteryEnergy);
       const small = stateAt(10.9);
-      assert.ok(E.inspect(small).good && E.inspect(small).residual<0);
+      assert.ok(E.inspect(small).good && E.inspect(small).residual<25 && E.inspect(small).residual>0);
       assert.equal(guide(small)[0],cue);
       const full = stateAt(14,23,'charge');
       near(full.batteryEnergy,34);
@@ -154,6 +207,9 @@ function verify() {
             const value = k => (1-f) * series[k][j] + f * series[k][j + 1];
             const point = E.sample(s, (value('M') - series.M[0]) * 25 / spans[index]);
             near(point.hour * 60, value('M'));
+            near(point.conventionalMin,0);
+            near(point.flexTarget,point.residual);
+            assert.ok(point.residual>0);
             near(point.demand / info.scale, value('L'));
             near(point.solar / info.scale, value('S'));
             near(point.wind / info.scale, value('W'));
