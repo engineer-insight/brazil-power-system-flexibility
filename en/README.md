@@ -8,9 +8,13 @@ At noon, solar power alone exceeds the city’s demand. At 17:00, even with the 
 
 ## Your first flight
 
+[Learn to play](https://engineer-insight.github.io/brazil-power-system-flexibility/en/#tutorial) in five optional steps with no timer or lives to lose. Try the controls and see why hydro output can drop even while city demand rises.
+
 Select **Play now**. Tap **−** or **+** to change the hydro target by 0.5 MW. Hold to adjust faster, or use the left and right arrow keys. Keep the dot under the duck near the green line. Look to the right to anticipate the next change. Stray too far for too long and you lose one of your three lives.
 
-Select **Practice at your own pace** to try the same day again with a different strategy.
+Each round ends with a recap. The next round starts in eight seconds. Choose **Pause** for more reading time or **Start now** to continue. In Survival round two, hydro tops out at 28 MW. Select **Charge** to store surplus energy and **Discharge** to cover a shortfall. The battery can offset a change in hydro output, keeping the dot on the curve. Watch battery power in MW and stored energy in MWh. Avoidable solar curtailment can cost lives even when demand is met.
+
+Select **Practice** to try the same day again with a different strategy.
 
 | Exercise | Try this |
 | --- | --- |
@@ -30,7 +34,15 @@ In **Store the Sun**, the green line shows net load, defined here as demand minu
 
 Demand grows by 5 MW while solar availability drops by 42 MW. Net load rises by **47 MW in five hours**, an average ramp of 9.4 MW per hour. At 17:00 hydro can supply at most 28 MW. The battery can deliver up to 12 MW, enough to cover the 9 MW gap at that moment. How long it can keep going depends on stored energy and discharge efficiency.
 
-After a run, compare solar curtailment, unserved energy and surplus after curtailment over the same time interval. You can replay the same scenario or share a link to let another person try it. Scores stay in your browser.
+After a run, compare solar curtailment, unserved energy and surplus after curtailment over the same time interval. You can replay the same scenario or share a link to let another person try it. Your history stays in your browser.
+
+## Optional leaderboard
+
+[View leaderboard](https://engineer-insight.github.io/brazil-power-system-flexibility/en/#ranking) · [GitHub comments](https://github.com/engineer-insight/brazil-power-system-flexibility/issues/5)
+
+After a run, choose **Save to leaderboard** and enter a nickname. **Save here** stores your best result for that nickname in this browser, without an account. To enter the public leaderboard, choose **Join via GitHub**. Copy the code and post just that line as a comment on the leaderboard thread using your GitHub account. Return to the game and tap **Refresh**.
+
+Your comment, nickname and GitHub profile will be public. Avoid personal details. Delete the comment to withdraw the entry. This is a casual leaderboard with self-reported scores. It shows the top 20 results per mode, one per account. Daily challenges also require matching scenarios. A higher round breaks a tie. The leaderboard uses GitHub’s public API and is subject to its rate limits. Tutorials and practice runs are excluded.
 
 ## What the results mean
 

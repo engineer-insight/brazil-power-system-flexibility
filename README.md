@@ -8,9 +8,13 @@ Ao meio-dia, a cidade tem mais sol do que precisa. Às 17h, mesmo com a hidrelé
 
 ## Primeira partida
 
+[Aprenda a jogar](https://engineer-insight.github.io/brazil-power-system-flexibility/#tutorial) em cinco etapas opcionais, sem cronômetro nem perda de chances. Experimente os controles e descubra por que a hidro pode diminuir enquanto a cidade consome mais.
+
 Em **Jogar agora**, ajuste a hidrelétrica com **−** e **+** ou com as setas do teclado. Um toque muda o pedido em 0,5 MW. Segure para variar mais depressa. Mantenha o ponto sob o pato perto da curva verde e olhe à direita para antecipar o próximo movimento. Desvios prolongados podem custar uma das três chances.
 
-Em **Treinar com calma**, experimente cada decisão com mais tempo.
+Ao concluir uma rodada, leia o resumo. A próxima começa em oito segundos. Escolha **Pausar** para ler com calma ou **Começar agora** para avançar. Na segunda rodada de Sobrevivência, a hidro fica limitada a 28 MW. Use **Carregar** quando houver sobra e **Entregar** quando faltar potência. A bateria pode compensar um ajuste da hidro e manter o ponto na linha. Confira o fluxo em MW e o estoque em MWh. Um corte solar evitável pode custar chances mesmo com a demanda atendida.
+
+Em **Treinar**, experimente cada decisão com mais tempo.
 
 | Treino | O que experimentar |
 | --- | --- |
@@ -30,7 +34,15 @@ No treino **Guarde o sol**, a curva verde representa a carga líquida, calculada
 
 A demanda aumenta 5 MW e a disponibilidade solar cai 42 MW. A carga líquida sobe **47 MW em cinco horas**, uma rampa média de 9,4 MW por hora. Às 17h, a hidro fornece no máximo 28 MW. A bateria pode entregar até 12 MW, mas por quanto tempo consegue cobrir a diferença de 9 MW? Isso depende da energia guardada, medida em MWh, e das perdas na descarga.
 
-No fim, abra **Ver balanço e desempenho**. Compare o corte de geração solar, a energia não atendida e o excedente após o corte em tentativas de mesma duração. Nas corridas, **Repetir o mesmo cenário** permite mudar a estratégia sem mudar as condições. Para desafiar outra pessoa, copie o link no balanço da corrida. A pontuação fica no seu navegador.
+No fim, abra **Ver balanço e desempenho**. Compare o corte de geração solar, a energia não atendida e o excedente após o corte em tentativas de mesma duração. Nas corridas, **Repetir o mesmo cenário** permite mudar a estratégia sem mudar as condições. Para desafiar outra pessoa, copie o link no balanço da corrida. O histórico fica no navegador.
+
+## Ranking opcional
+
+[Ver ranking](https://engineer-insight.github.io/brazil-power-system-flexibility/#ranking) · [Comentários no GitHub](https://github.com/engineer-insight/brazil-power-system-flexibility/issues/5)
+
+Ao fim de uma corrida, selecione **Salvar no ranking** e digite um apelido. **Salvar aqui** guarda o melhor resultado por apelido neste navegador, sem conta. Para participar do ranking público, escolha **Participar pelo GitHub**. Copie o código e publique somente essa linha como comentário no tópico do ranking com sua conta do GitHub. Volte ao jogo e toque em **Atualizar**.
+
+O comentário, o apelido e o perfil do GitHub ficam públicos. Evite dados pessoais. Exclua o comentário para retirar a entrada. O ranking é recreativo e as pontuações são autodeclaradas. Mostra até 20 resultados por modo, um por conta. No desafio diário, o cenário também precisa coincidir. Empates favorecem a rodada mais alta. A consulta usa a API pública do GitHub e está sujeita aos limites do serviço. Treinos e tutorial ficam fora do placar.
 
 ## Como interpretar
 
