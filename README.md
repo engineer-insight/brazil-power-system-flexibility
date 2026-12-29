@@ -1,6 +1,6 @@
 # Equilibre a Curva do Pato
 
-**[Jogar no navegador](https://engineer-insight.github.io/brazil-power-system-flexibility/) · [Explorar a curva interativa](https://engineer-insight.github.io/brazil-power-system-flexibility/#guia)**
+**[Jogar no navegador](https://engineer-insight.github.io/brazil-power-system-flexibility/) · [Explorar a curva interativa](https://engineer-insight.github.io/brazil-power-system-flexibility/#guia) · [Play in English](https://engineer-insight.github.io/brazil-power-system-flexibility/en/) · [English guide](./en/README.md)**
 
 [![Equilibre a Curva do Pato, jogo de Felipe Figueiró](./capa.jpg)](https://engineer-insight.github.io/brazil-power-system-flexibility/)
 
@@ -15,7 +15,7 @@ Em **Treinar com calma**, experimente cada decisão com mais tempo.
 | Treino | O que experimentar |
 | --- | --- |
 | Surfe a curva | Reduza a geração da hidro quando a solar subir. Observe quanto de água sobra para a tarde. |
-| Guarde o sol | Compare duas partidas, uma com a bateria em repouso e outra carregando no vale solar e entregando na subida. |
+| Guarde o sol | Compare duas partidas, uma com a bateria em repouso até as 15h e outra carregando nas sobras até as 15h. Libere a descarga a partir das 15h nas duas. |
 | Antecipe a noite | Ligue a térmica em horários diferentes. Observe como a velocidade de resposta limita a geração disponível às 17h. |
 
 ## Por que a curva sobe tanto?
@@ -28,7 +28,7 @@ No treino **Guarde o sol**, a curva verde representa a carga líquida, calculada
 | 15h | 38 MW | 26 MW | 12 MW |
 | 17h | 39 MW | 2 MW | 37 MW |
 
-A demanda aumenta 5 MW e a disponibilidade solar cai 42 MW. A carga líquida varia **47 MW**. Às 17h, a hidro fornece no máximo 28 MW. A bateria pode entregar até 12 MW, mas por quanto tempo consegue cobrir a diferença de 9 MW? Isso depende da energia guardada, medida em MWh, e das perdas na descarga.
+A demanda aumenta 5 MW e a disponibilidade solar cai 42 MW. A carga líquida sobe **47 MW em cinco horas**, uma rampa média de 9,4 MW por hora. Às 17h, a hidro fornece no máximo 28 MW. A bateria pode entregar até 12 MW, mas por quanto tempo consegue cobrir a diferença de 9 MW? Isso depende da energia guardada, medida em MWh, e das perdas na descarga.
 
 No fim, abra **Ver balanço e desempenho**. Compare o corte de geração solar, a energia não atendida e o excedente após o corte em tentativas de mesma duração. Nas corridas, **Repetir o mesmo cenário** permite mudar a estratégia sem mudar as condições. Para desafiar outra pessoa, copie o link no balanço da corrida. A pontuação fica no seu navegador.
 
