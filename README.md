@@ -34,6 +34,10 @@ Em **Jogar agora**, ajuste a hidrelétrica com **−** e **+** ou com as setas d
 
 Ao concluir uma rodada, leia o resumo. A próxima começa em oito segundos. Escolha **Pausar** para ler com calma ou **Começar agora** para avançar. Na segunda rodada de Sobrevivência, a hidro fica limitada a 28 MW. Use **Carregar** quando houver sobra e **Entregar** quando faltar potência. A bateria pode compensar um ajuste da hidro e manter o ponto na linha. Confira o fluxo em MW e o estoque em MWh. Um corte solar evitável pode custar chances mesmo com a demanda atendida.
 
+**Por que o pato para em 0 MW?** A linha horizontal pontilhada marca o zero. O rastro dourado mostra sua trajetória. Na segunda rodada, o ponto sob o pato representa a geração da hidro mais a descarga da bateria menos a potência de recarga. A hidro só pode descer até zero. Se a curva verde ficar abaixo do pontilhado, a solar disponível supera o consumo. Toque em **Carregar** para absorver a sobra. Com a hidro zerada e a bateria absorvendo 5 MW, por exemplo, o ponto vai a −5 MW. A cidade continua consumindo energia.
+
+Na segunda rodada, a bateria absorve até **12 MW** e armazena até **34 MWh**. Com a hidro zerada, o jogo corta a parcela da solar que a bateria não consegue absorver naquele instante. A curva verde continua mostrando o consumo menos a solar disponível antes do corte. O cálculo dos pontos considera esse limite.
+
 Em **Treinar**, experimente cada decisão com mais tempo.
 
 | Treino | O que experimentar |

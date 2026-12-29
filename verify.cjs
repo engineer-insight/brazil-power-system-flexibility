@@ -76,6 +76,60 @@ function verify() {
   });
 
   for (const file of ['index.html', 'en/index.html']) {
+    test(file + ' • 0 MW, signed battery power and second-round prompts', () => {
+      const E = loadEngine(file), en = file.startsWith('en/');
+      const html = checked(file), code = html.match(/<script>([\s\S]*?)<\/script>/)[1];
+      assert.ok(html.includes('name="game-version" content="1.1.1"'));
+      assert.ok(code.includes("fillText('0 MW'"));
+      assert.ok(code.includes(en?'dotted 0 MW line':'linha pontilhada de 0 MW'));
+      const begin = code.indexOf('const zeroMessages='), end = code.indexOf('function hud()', begin);
+      assert.ok(begin > 0 && end > begin);
+      const ctx = {E, tr:(pt,eng)=>en?eng:pt};
+      vm.runInNewContext(code.slice(begin, end), ctx, {timeout:1000});
+      function stateAt(hour, seed=23, batteryMode='idle') {
+        let state = E.start(E.createRushState(2,3,seed,'classic'));
+        const duration = E.getScenario(state).duration;
+        near(duration,25);
+        const stop = (hour-8)*duration/12;
+        for (let step=0; state.elapsed<stop-1e-8; step++) {
+          assert.ok(step<2000 && state.status==='running');
+          state = E.step(E.setControl(state,{hydroTarget:Math.max(0,E.inspect(state).residual),batteryMode}),Math.min(E.fixedStep,stop-state.elapsed));
+        }
+        assert.equal(state.status,'running');
+        near(state.hour,hour);
+        return state;
+      }
+      const guide = state => {
+        Object.assign(ctx,{s:state,f:E.inspect(state),day:E.getScenario(state)});
+        return ctx.zeroMessage();
+      };
+      const cue = en?'Tap Charge':'Toque em Carregar';
+      const noon = stateAt(12), f = E.inspect(noon), message = guide(noon);
+      near(f.hydro,0);
+      near(f.battery,0);
+      assert.ok(f.residual < -10 && f.danger.active);
+      assert.equal(message[0],cue);
+      assert.match(message[1],/0 MW/);
+      assert.equal(ctx.cueText(),cue);
+      const clear = E.setControl(noon,{batteryMode:'charge'}), g = E.inspect(clear);
+      assert.notEqual(guide(clear)[0],cue);
+      near(g.hydro+g.battery,g.residual);
+      near(g.charge+g.demand,g.solarUsed);
+      assert.ok(E.step(clear,E.fixedStep).batteryEnergy>clear.batteryEnergy);
+      const small = stateAt(10.9);
+      assert.ok(E.inspect(small).good && E.inspect(small).residual<0);
+      assert.equal(guide(small)[0],cue);
+      const full = stateAt(14,23,'charge');
+      near(full.batteryEnergy,34);
+      assert.equal(guide(E.setControl(full,{batteryMode:'idle'}))[0],en?'Battery full':'Bateria cheia');
+      const capped = E.setControl(stateAt(12,87),{batteryMode:'charge'}), c = E.inspect(capped);
+      near(c.charge,12);
+      assert.ok(c.curtailed>.5);
+      near(c.curtailed,c.unavoidableCut);
+      assert.equal(guide(capped)[0],en?'Charging at limit':'Carga no limite');
+      assert.equal(guide(stateAt(9)),null);
+      assert.equal(guide(E.createDailyState(20261229)),null);
+    });
     test(file + ' • SHA-256, CSP, embedded values, calendar and interpolation', () => {
       const E = loadEngine(file);
       assert.deepEqual(JSON.parse(JSON.stringify(E.dailyCases)), cases);

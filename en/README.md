@@ -34,6 +34,10 @@ Select **Play now**. Tap **−** or **+** to change the hydro target by 0.5 MW. 
 
 Each round ends with a recap. The next round starts in eight seconds. Choose **Pause** for more reading time or **Start now** to continue. In Survival round two, hydro tops out at 28 MW. Select **Charge** to store surplus energy and **Discharge** to cover a shortfall. The battery can offset a change in hydro output, keeping the dot on the curve. Watch battery power in MW and stored energy in MWh. Avoidable solar curtailment can cost lives even when demand is met.
 
+**Why does the duck stop at 0 MW?** The horizontal dotted line marks zero. The gold trail traces the path of the dot. In the second round, the dot under the duck represents hydro output plus battery discharge minus charging power. Hydro can only drop to zero. When the green line dips below zero, available solar exceeds demand. Tap **Charge** to absorb the surplus. For example, with hydro at zero and the battery charging at 5 MW, the dot shows −5 MW. The city is still using electricity.
+
+The second-round battery can absorb up to **12 MW** and store up to **34 MWh**. The model curtails solar power it cannot absorb at that instant with hydro at zero. The green line still shows demand minus available solar before curtailment. The game accounts for this limit when scoring your moves.
+
 Select **Practice** to try the same day again with a different strategy.
 
 | Exercise | Try this |

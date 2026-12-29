@@ -1,12 +1,12 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "date": "2026-12-29",
-  "branch": "game/v1.1.0",
+  "branch": "game/v1.1.1",
   "publishedBranch": "gh-pages",
   "previous": {
-    "version": "1.0.0",
-    "branch": "game/v1.0.0",
-    "commit": "feddf4d362aa586f705b8fb1454dd93f53180519"
+    "version": "1.1.0",
+    "branch": "game/v1.1.0",
+    "commit": "416d6dba205b08d5a9bd97436fb4b15a073f8c59"
   },
   "defaultLanguage": "pt-BR",
   "languages": [
@@ -34,12 +34,12 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "CHANGELOG.md": {
-      "bytes": 7162,
-      "sha256": "23eaa5ce4134105c3f8a1f9abd520340681b65ff2184c8f6820f7e0868d91a4a"
+      "bytes": 9758,
+      "sha256": "ce4698ce9d02e609864d4875ea58f8108194d048f9f6d8096bea041040d2098e"
     },
     "README.md": {
-      "bytes": 8038,
-      "sha256": "0bfaf3991053bf9a4f7b839b3f0de4889e7d89628a645108def4a1270e995a7b"
+      "bytes": 8887,
+      "sha256": "d8b26c06352b4855824fb868a323db013b212b9112aa12b6cb7d3189d305d558"
     },
     "capa.jpg": {
       "bytes": 100541,
@@ -50,24 +50,24 @@
       "sha256": "5c8c3c9abfe9a5d49919dd0f7e1a48162f7da97e306049504f9fee97b91fa76e"
     },
     "en/README.md": {
-      "bytes": 7490,
-      "sha256": "a9d213fc0463d5e55834f9629b72d6d1abff271a1d6fcc73df0c0ad85d7e511e"
+      "bytes": 8283,
+      "sha256": "467b07245a26cca2acd678c843482cc1fd6bf468d7b6d645b586b50d69aceca9"
     },
     "en/capa.jpg": {
       "bytes": 176370,
       "sha256": "b2c9f12e1b789e39cc187b509ecd771cc01c0cfdb8fd1a5592e964bad391517e"
     },
     "en/index.html": {
-      "bytes": 928854,
-      "sha256": "fab3e5768dbaad0dc82161ee2d316a1ea0a577c3cd5aa1f86ee6e26b120dd6b6"
+      "bytes": 932329,
+      "sha256": "fc69cb5735d6f9099d9b3b0a1c24f7350d5b80eeebf4a25302a87d72e0dc5e61"
     },
     "index.html": {
-      "bytes": 928644,
-      "sha256": "aae72943d3b44d7667b0271914e98651f6e22ee35f987e19ae6ab775bf0e5098"
+      "bytes": 932192,
+      "sha256": "7f5326bc3d8b39b0054baf461d679aaeaad4aab887c49ca867d60ffddf03e7b9"
     },
     "verify.cjs": {
-      "bytes": 7252,
-      "sha256": "56ed5cce37416dad94a0d6d06c54ed9c8e2bd3ebc050293bfea16a1d036aa885"
+      "bytes": 10113,
+      "sha256": "2f3e59d0e50ce56b7a8accdc4c9fe6de6a7fa7b065797e45bc97c9dc60a3333d"
     }
   }
 }

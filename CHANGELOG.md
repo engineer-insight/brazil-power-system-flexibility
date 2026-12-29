@@ -2,14 +2,27 @@
 
 [Jogar](https://engineer-insight.github.io/brazil-power-system-flexibility/) · [Desafio do dia](https://engineer-insight.github.io/brazil-power-system-flexibility/#daily) · [English guide](./en/README.md) · [Daily Challenge](https://engineer-insight.github.io/brazil-power-system-flexibility/en/#daily)
 
-O site acompanha o ramo `gh-pages`. Os ramos `game/v1.0.0` e `game/v1.1.0` preservam as versões do jogo. Cada publicação corresponde a um commit. A numeração começa com a última versão anterior ao rodízio do SIN.
+O site acompanha o ramo `gh-pages`. Os ramos `game/v1.0.0`, `game/v1.1.0` e `game/v1.1.1` preservam as versões do jogo. Cada publicação corresponde a um commit. A numeração começa com a última versão anterior ao rodízio do SIN.
 
 | Versão de 29/12/2026 | Mudança |
 | --- | --- |
+| [v1.1.1](https://github.com/engineer-insight/brazil-power-system-flexibility/tree/game/v1.1.1) | Referência de 0 MW, tutorial e instrução de carga da bateria em português e inglês. |
 | [v1.1.0](https://github.com/engineer-insight/brazil-power-system-flexibility/tree/game/v1.1.0) | Cinco cenários do SIN em rodízio no Desafio do dia, em português e inglês. |
 | [v1.0.0](https://github.com/engineer-insight/brazil-power-system-flexibility/commit/feddf4d362aa586f705b8fb1454dd93f53180519) | Referência anterior ao rodízio. Inclui o tutorial opcional, orientações da segunda rodada e o ranking pelo GitHub. |
 | [Versão bilíngue](https://github.com/engineer-insight/brazil-power-system-flexibility/commit/4a92a22ad145df2559cd5a5c5b6480171e1a20e5) | Inclusão do inglês e do link de autoria, com português como padrão. |
 | [Primeira publicação](https://github.com/engineer-insight/brazil-power-system-flexibility/commit/b1b334207a8c111c024c51daac3092eb8d7c21d3) | Jogo, guia interativo, treinos e desafios. |
+
+## v1.1.1 • Por que o pato para em zero?
+
+A linha horizontal pontilhada indica **0 MW** nas corridas e nos treinos. A curva verde usa o consumo menos a solar disponível antes do corte. Na segunda rodada, a posição do ponto sob o pato é a potência da hidro mais a descarga da bateria menos a carga da bateria. Quando a hidro está em zero e a bateria em repouso, o ponto fica em zero mesmo que a curva verde esteja abaixo. No terceiro passo do tutorial, uma cidade com 34 MW de consumo e 44 MW de solar disponível oferece o exemplo de uma carga líquida de −10 MW.
+
+A tela destaca **Carregar** se a hidro já está em zero e a bateria ainda pode absorver a sobra solar. A orientação também aparece quando o desvio ainda cabe na margem de pontuação e durante um alerta de risco. Com a bateria cheia ou carregando no limite, a interface explica o corte. O jogador não perde precisão pela parcela de corte inevitável nas condições daquele instante. A bateria tem limites diferentes de potência (12 MW) e de energia acumulada (34 MWh) na segunda rodada.
+
+O motor de balanço, a pontuação, as séries do SIN e o ranking são os mesmos da v1.1.0. No Desafio do dia, a escala continua em GW e inclui a contribuição eólica. Os [sete testes disponíveis](./verify.cjs) incluem a referência do zero, a resposta da bateria, os limites de carga e a equivalência dos cenários históricos entre os dois idiomas.
+
+Em 29/12/2026, passaram 107 testes por idioma, 144 testes complementares e os sete testes dos arquivos de distribuição. No Chrome, duas partidas, uma em cada idioma, chegaram à terceira rodada com as três vidas. Durante a segunda rodada, alternamos entre oito tamanhos de tela de celular em retrato e paisagem, sem usar um aparelho físico. Com a hidro em zero, a recarga de 5 MW levou o ponto a −5 MW no teste em português.
+
+Quando a tela demora a atualizar, o modo Sobrevivência suspende o avanço da simulação para preservar as chances do jogador. Nessas condições, os 25 segundos da segunda rodada podem durar mais no relógio. O Desafio do dia mantém sua própria contagem de tempo ativo.
 
 ## v1.1.0 • Regras do Desafio do dia
 
@@ -42,7 +55,7 @@ O [manifesto](./version.json) registra as regras, a versão dos dados, o commit 
 
 O conjunto de desenvolvimento inclui testes de toque interrompido, pausa e retomada, virada de ano, distribuição de pontos, ranking e avanço da segunda rodada. Os ensaios móveis usam dimensões de tela simuladas em navegador. Os cinco testes do verificador podem ser repetidos diretamente a partir desta publicação.
 
-### Verificação da publicação de 29/12/2026
+### Verificação da v1.1.0 em 29/12/2026
 
 Passaram 107 testes em cada idioma, 100 testes complementares e 5 testes do verificador da publicação. O ensaio da segunda rodada incluiu 64 sequências de controles em cada idioma. Os testes do ranking usaram dados simulados e não publicaram resultados.
 
@@ -59,5 +72,7 @@ No Chrome, cada partida passou por oito dimensões de tela em pixels CSS (320×5
 O intervalo medido pelo navegador também inclui a apresentação da primeira tela e o tempo até a detecção do resultado. Os testes automatizados de fluxo e do motor percorreram os cinco cenários nos dois idiomas.
 
 ## English
+
+Version 1.1.1 labels the 0 MW line, clarifies net load in the tutorial and highlights **Charge** as hydro reaches zero when there is surplus solar and the battery can still take it. The battery in the second round can absorb up to 12 MW and store up to 34 MWh.
 
 Version 1.1.0 introduces a single 25-second daily round with five historical Brazilian grid scenarios. The rotation starts on December 29, 2026 and changes at midnight in Brasília. The target is load minus recorded solar and wind output. Player-controlled generation is simulated. The [English guide](./en/README.md) has links to replay each case. The [dataset](./data/sin-v1.json) records timestamps, gaps, source hashes, units and rules. Run `node --test verify.cjs` in a trusted checkout of this release to verify the embedded data and both engines offline.
