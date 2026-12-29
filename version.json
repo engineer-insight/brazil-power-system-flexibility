@@ -1,0 +1,73 @@
+{
+  "version": "1.1.0",
+  "date": "2026-12-29",
+  "branch": "game/v1.1.0",
+  "publishedBranch": "gh-pages",
+  "previous": {
+    "version": "1.0.0",
+    "branch": "game/v1.0.0",
+    "commit": "feddf4d362aa586f705b8fb1454dd93f53180519"
+  },
+  "defaultLanguage": "pt-BR",
+  "languages": [
+    "pt-BR",
+    "en"
+  ],
+  "daily": {
+    "rules": "sin1",
+    "dataset": "data/sin-v1.json",
+    "seconds": 25,
+    "maxScore": 705,
+    "timeZone": "America/Sao_Paulo",
+    "rotationAnchor": "2026-12-29",
+    "cycle": [
+      "week",
+      "water",
+      "norway",
+      "holiday",
+      "scotland"
+    ]
+  },
+  "files": {
+    ".nojekyll": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "CHANGELOG.md": {
+      "bytes": 7162,
+      "sha256": "23eaa5ce4134105c3f8a1f9abd520340681b65ff2184c8f6820f7e0868d91a4a"
+    },
+    "README.md": {
+      "bytes": 8038,
+      "sha256": "0bfaf3991053bf9a4f7b839b3f0de4889e7d89628a645108def4a1270e995a7b"
+    },
+    "capa.jpg": {
+      "bytes": 100541,
+      "sha256": "512340e6cd3f133f40ef3bb7d751c94c40d6a24ad08c60e7be8e388d0222e33d"
+    },
+    "data/sin-v1.json": {
+      "bytes": 23389,
+      "sha256": "5c8c3c9abfe9a5d49919dd0f7e1a48162f7da97e306049504f9fee97b91fa76e"
+    },
+    "en/README.md": {
+      "bytes": 7490,
+      "sha256": "a9d213fc0463d5e55834f9629b72d6d1abff271a1d6fcc73df0c0ad85d7e511e"
+    },
+    "en/capa.jpg": {
+      "bytes": 176370,
+      "sha256": "b2c9f12e1b789e39cc187b509ecd771cc01c0cfdb8fd1a5592e964bad391517e"
+    },
+    "en/index.html": {
+      "bytes": 928854,
+      "sha256": "fab3e5768dbaad0dc82161ee2d316a1ea0a577c3cd5aa1f86ee6e26b120dd6b6"
+    },
+    "index.html": {
+      "bytes": 928644,
+      "sha256": "aae72943d3b44d7667b0271914e98651f6e22ee35f987e19ae6ab775bf0e5098"
+    },
+    "verify.cjs": {
+      "bytes": 7252,
+      "sha256": "56ed5cce37416dad94a0d6d06c54ed9c8e2bd3ebc050293bfea16a1d036aa885"
+    }
+  }
+}

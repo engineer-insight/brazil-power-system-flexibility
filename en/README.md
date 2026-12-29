@@ -6,6 +6,26 @@
 
 At noon, solar power alone exceeds the city’s demand. At 17:00, even with the hydro plant at full output, the city is 9 MW short. How would you use the five hours in between?
 
+## Daily Challenge · Brazil’s power grid
+
+[**Play for 25 seconds**](https://engineer-insight.github.io/brazil-power-system-flexibility/en/#daily) · [Version history](../CHANGELOG.md) · [Data and sources](../data/sin-v1.json)
+
+Open **Challenges → Daily Challenge**. The green line shows load on Brazil’s interconnected grid (SIN) after subtracting solar and wind output at that time. Use **−** and **+** to adjust the combined output of the other sources. Tap to change it by 1 GW or hold to move faster. Keep the dot below the duck near the green line.
+
+One round lasts 25 seconds. Leaving the scoring band resets the multiplier. You always get to finish. Open **Compare days and review my flight** in the results to see the historical curves and your own trace.
+
+| Challenge | Historical date | What to watch |
+| --- | --- | --- |
+| [An August Sunday](https://engineer-insight.github.io/brazil-power-system-flexibility/en/#pato=daily.20261229) | Aug 30, 2026 | Compare the rise from 15:00 to 19:00 with Wednesday and Saturday. |
+| [A dry-season Friday](https://engineer-insight.github.io/brazil-power-system-flexibility/en/#pato=daily.20261230) | Sep 19, 2025 | Two Fridays with similar load had very different hydropower output. |
+| [Brazil vs Norway](https://engineer-insight.github.io/brazil-power-system-flexibility/en/#pato=daily.20261231) | Jul 5, 2026 | A rise turned into a fall within minutes. |
+| [Labour Day](https://engineer-insight.github.io/brazil-power-system-flexibility/en/#pato=daily.20270101) | May 1, 2026 | See demand pick up as solar generation drops. |
+| [Brazil vs Scotland](https://engineer-insight.github.io/brazil-power-system-flexibility/en/#pato=daily.20270102) | Jun 24, 2026 | Hydropower was already changing before kick-off. |
+
+The challenge rotates at midnight in Brasília. The table links replay dates from the first cycle. Scores are grouped by challenge date. The curve carries the historical date.
+
+The hourly averages come from [ONS energy balance data](https://dados.ons.org.br/dataset/balanco-energia-subsistema). The World Cup windows use [ONS intraday data](https://www.ons.org.br/paginas/energia-agora/carga-e-geracao), usually five minutes apart. Dashed green segments bridge missing observations. Comparisons illustrate specific days. Player-controlled generation is simulated.
+
 ## Your first flight
 
 [Learn to play](https://engineer-insight.github.io/brazil-power-system-flexibility/en/#tutorial) in five optional steps with no timer or lives to lose. Try the controls and see why hydro output can drop even while city demand rises.
@@ -42,11 +62,11 @@ After a run, compare solar curtailment, unserved energy and surplus after curtai
 
 After a run, choose **Save to leaderboard** and enter a nickname. **Save here** stores your best result for that nickname in this browser, without an account. To enter the public leaderboard, choose **Join via GitHub**. Copy the code and post just that line as a comment on the leaderboard thread using your GitHub account. Return to the game and tap **Refresh**.
 
-Your comment, nickname and GitHub profile will be public. Avoid personal details. Delete the comment to withdraw the entry. This is a casual leaderboard with self-reported scores. It shows the top 20 results per mode, one per account. Daily challenges also require matching scenarios. A higher round breaks a tie. The leaderboard uses GitHub’s public API and is subject to its rate limits. Tutorials and practice runs are excluded.
+Your comment, nickname and GitHub profile will be public. Avoid personal details. Delete the comment to withdraw the entry. This is a casual leaderboard with self-reported scores. It shows the top 20 results per mode, one per account. Daily challenges also require the same challenge date and rules version. A higher round breaks a tie. The leaderboard uses GitHub’s public API and is subject to its rate limits. Tutorials and practice runs are excluded.
 
 ## What the results mean
 
-Each day runs from 08:00 to 20:00 and starts with fresh resources. This fictional, single-bus system illustrates operating decisions. It does not reproduce real grid dispatch, transmission constraints, frequency or market settlements. In Brazilian Portuguese, “pagar o pato” means getting stuck with the bill. The joke is about consumers. Whether a particular cost reaches them depends on rules and contracts.
+Outside the Daily Challenge, each day runs from 08:00 to 20:00 and starts with fresh resources. This fictional, single-bus system illustrates operating decisions. It does not reproduce real grid dispatch, transmission constraints, frequency or market settlements. In Brazilian Portuguese, “pagar o pato” means getting stuck with the bill. The joke is about consumers. Whether a particular cost reaches them depends on rules and contracts.
 
 [CAISO · The duck curve](https://www.caiso.com/Documents/FlexibleResourcesHelpRenewables_FastFacts.pdf) · [ONS · Managing surplus energy (Portuguese)](https://www.ons.org.br/Paginas/faq_curtailment.aspx) · [EIA · Battery power and duration](https://www.eia.gov/todayinenergy/detail.php?id=51798). Accessed December 29, 2026.
 

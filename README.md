@@ -6,6 +6,26 @@
 
 Ao meio-dia, a cidade tem mais sol do que precisa. Às 17h, mesmo com a hidrelétrica no máximo, ainda faltam 9 MW. O que você faria nas cinco horas entre esses dois momentos?
 
+## Desafio do dia · SIN
+
+[**Jogar 25 segundos**](https://engineer-insight.github.io/brazil-power-system-flexibility/#daily) · [Histórico de versões](./CHANGELOG.md) · [Dados e fontes](./data/sin-v1.json)
+
+Em **Desafios → Desafio do dia**, a curva verde mostra a carga do Sistema Interligado Nacional que resta depois de descontar a geração solar e a eólica do mesmo horário. **−** e **+** ajustam a entrega conjunta das demais fontes. Um toque varia 1 GW. Segure para variar mais rápido. Siga o ponto sob o pato e antecipe a próxima mudança.
+
+Você tem uma rodada de 25 segundos. Sair da faixa interrompe o multiplicador de pontos. A partida continua até o fim. Abra **Comparar os dias e ver meu desempenho** no resultado para conferir as curvas e a sua trajetória.
+
+| Caso do rodízio | Data no SIN | O que observar |
+| --- | --- | --- |
+| [Domingo](https://engineer-insight.github.io/brazil-power-system-flexibility/#pato=daily.20261229) | 30/08/2026 | Compare a subida das 15h às 19h com a da quarta e a do sábado. |
+| [Sexta no período seco](https://engineer-insight.github.io/brazil-power-system-flexibility/#pato=daily.20261230) | 19/09/2025 | Duas sextas com cargas parecidas tiveram contribuições hidráulicas distintas. |
+| [Brasil × Noruega](https://engineer-insight.github.io/brazil-power-system-flexibility/#pato=daily.20261231) | 05/07/2026 | A subida deu lugar a uma queda em poucos minutos. |
+| [Feriado](https://engineer-insight.github.io/brazil-power-system-flexibility/#pato=daily.20270101) | 01/05/2026 | Observe a volta do consumo enquanto a geração solar cai. |
+| [Brasil × Escócia](https://engineer-insight.github.io/brazil-power-system-flexibility/#pato=daily.20270102) | 24/06/2026 | A geração hidráulica já se movia antes do apito inicial. |
+
+O desafio muda à meia-noite de Brasília. Os links da tabela fixam os dias do primeiro ciclo para permitir a repetição. A data do ranking é a do desafio. A data exibida na curva é a do dado histórico.
+
+Usamos médias horárias do [Balanço de Energia nos Subsistemas](https://dados.ons.org.br/dataset/balanco-energia-subsistema) e leituras do [Energia Agora](https://www.ons.org.br/paginas/energia-agora/carga-e-geracao) do ONS. Na Copa, o relógio segue os horários reais das leituras, em geral a cada cinco minutos. O traço verde descontínuo marca a interpolação em lacunas. A comparação entre dias é descritiva. A entrega comandada pelo jogador é simulada.
+
 ## Primeira partida
 
 [Aprenda a jogar](https://engineer-insight.github.io/brazil-power-system-flexibility/#tutorial) em cinco etapas opcionais, sem cronômetro nem perda de chances. Experimente os controles e descubra por que a hidro pode diminuir enquanto a cidade consome mais.
@@ -42,11 +62,11 @@ No fim, abra **Ver balanço e desempenho**. Compare o corte de geração solar, 
 
 Ao fim de uma corrida, selecione **Salvar no ranking** e digite um apelido. **Salvar aqui** guarda o melhor resultado por apelido neste navegador, sem conta. Para participar do ranking público, escolha **Participar pelo GitHub**. Copie o código e publique somente essa linha como comentário no tópico do ranking com sua conta do GitHub. Volte ao jogo e toque em **Atualizar**.
 
-O comentário, o apelido e o perfil do GitHub ficam públicos. Evite dados pessoais. Exclua o comentário para retirar a entrada. O ranking é recreativo e as pontuações são autodeclaradas. Mostra até 20 resultados por modo, um por conta. No desafio diário, o cenário também precisa coincidir. Empates favorecem a rodada mais alta. A consulta usa a API pública do GitHub e está sujeita aos limites do serviço. Treinos e tutorial ficam fora do placar.
+O comentário, o apelido e o perfil do GitHub ficam públicos. Evite dados pessoais. Exclua o comentário para retirar a entrada. O ranking é recreativo e as pontuações são autodeclaradas. Mostra até 20 resultados por modo, um por conta. No desafio diário, a data e a versão das regras também precisam coincidir. Empates favorecem a rodada mais alta. A consulta usa a API pública do GitHub e está sujeita aos limites do serviço. Treinos e tutorial ficam fora do placar.
 
 ## Como interpretar
 
-O jogo usa uma cidade fictícia e dias simulados das 8h às 20h. A cada novo dia os estoques são renovados. A faixa de precisão é uma regra do jogo. O modelo não representa a rede de transmissão, a frequência elétrica, o despacho do SIN ou os custos da operação. A pergunta “Quem paga o pato?” é uma sátira. Os MWh de corte não se convertem diretamente em reais na conta de luz.
+Fora do Desafio do dia, o jogo usa uma cidade fictícia e dias simulados das 8h às 20h. A cada novo dia os estoques são renovados. A faixa de precisão é uma regra do jogo. O modelo não representa a rede de transmissão, a frequência elétrica, o despacho do SIN ou os custos da operação. A pergunta “Quem paga o pato?” é uma sátira. Os MWh de corte não se convertem diretamente em reais na conta de luz.
 
 **Para saber mais** · [CAISO — curva do pato](https://www.caiso.com/Documents/FlexibleResourcesHelpRenewables_FastFacts.pdf) · [ONS — gestão de excedentes](https://www.ons.org.br/Paginas/faq_curtailment.aspx) · [EIA — potência e duração de baterias](https://www.eia.gov/todayinenergy/detail.php?id=51798). Referências consultadas em 29/12/2026.
 
