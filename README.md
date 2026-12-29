@@ -1,52 +1,41 @@
-# ![Brazilian power-system operation and flexibility | Felipe Figueiró](./assets/header-en.svg)
+# Equilibre a Curva do Pato
 
-[Português](./README.pt-BR.md) | **English** | [Felipe Figueiró’s profile](https://github.com/engineer-insight) | [ORCID](https://orcid.org/0009-0004-5838-2555) | [Curtailment and distribution](#curtailment-type-iii-plants-and-distribution-coordination) | [How to cite](./CITATION.md)
+**[Jogar no navegador](https://engineer-insight.github.io/brazil-power-system-flexibility/) · [Explorar a curva interativa](https://engineer-insight.github.io/brazil-power-system-flexibility/#guia)**
 
-## When should a solar portfolio manager revise a delivery forecast?
+[![Equilibre a Curva do Pato, jogo de Felipe Figueiró](./capa.jpg)](https://engineer-insight.github.io/brazil-power-system-flexibility/)
 
-Wind and solar curtailment in Brazil totalled **5.11 TWh** in September 2026, down **9.0%** from August. Wind accounted for the entire decline. Solar curtailment rose from **1.60 to 1.65 TWh** despite the shorter month.
+Ao meio-dia, a cidade tem mais sol do que precisa. Às 17h, mesmo com a hidrelétrica no máximo, ainda faltam 9 MW. O que você faria nas cinco horas entre esses dois momentos?
 
-Applying the national decline to a solar portfolio could lead a manager to overestimate how much energy the plants can deliver. Before revising a forecast, I check which plants face recurring restrictions and how much of their generation falls within those hours.
+## Primeira partida
 
-[September 2026 brief · PDF in Portuguese](./curtailment/2026-09_Curtailment_Felipe_Figueiro.pdf) · [Charts and calculations by source](./curtailment/README.md) · [Plant and contract analysis](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/curtailment-and-distribution.md)
+Em **Jogar agora**, ajuste a hidrelétrica com **−** e **+** ou com as setas do teclado. Um toque muda o pedido em 0,5 MW. Segure para variar mais depressa. Mantenha o ponto sob o pato perto da curva verde e olhe à direita para antecipar o próximo movimento. Desvios prolongados podem custar uma das três chances.
 
-## Curtailment, Type III plants and distribution coordination
+Em **Treinar com calma**, experimente cada decisão com mais tempo.
 
-**Generation constraints.** For the Curtailment Index, I use half-hourly records from Brazil’s national system operator (ONS) to compare the frequency, duration and reported causes of curtailment. The ONS datasets for [wind](https://dados.ons.org.br/dataset/restricao_coff_eolica_usi) and [solar](https://dados.ons.org.br/dataset/restricao_coff_fotovoltaica) cover plants classified as Type I, II-B and II-C.
+| Treino | O que experimentar |
+| --- | --- |
+| Surfe a curva | Reduza a geração da hidro quando a solar subir. Observe quanto de água sobra para a tarde. |
+| Guarde o sol | Compare duas partidas, uma com a bateria em repouso e outra carregando no vale solar e entregando na subida. |
+| Antecipe a noite | Ligue a térmica em horários diferentes. Observe como a velocidade de resposta limita a geração disponível às 17h. |
 
-**Financial exposure.** From the ONS records I estimated total wind and solar curtailment of **8.17 TWh** between January and April 2026. Valuing that energy at Brazil’s short-term settlement price (PLD) put the exposure at **BRL 1.34 billion**. Determining whether a generator lost revenue requires hourly prices in its submarket, contract obligations and any compensation it received.
+## Por que a curva sobe tanto?
 
-**Type III plants.** In a separate study of the events of 7 June and 23 August 2026, I compared metered output from Brazil’s electricity market operator ([CCEE](https://www.ccee.org.br/)) with reference generation for the same 1,092 plants. I found a similar drop in output on both dates at **99 plants**. The pattern helps identify sites for closer examination. Confirming a curtailment order or a local grid constraint requires operating records.
+No treino **Guarde o sol**, a curva verde representa a carga líquida, calculada pela diferença entre a demanda e a potência solar disponível.
 
-[Analysis of the two events · 26 Aug 2026](https://axionnenergia.com/leituras/operacao-sin-fronteira-distribuicao) · [Exploratory study of individual plants](https://pt.linkedin.com/posts/axionnenergia_usinas-tipo-iii-o-que-muda-quando-acompanhamos-activity-7513187660958425088-PACd)
+| Hora | Demanda | Solar disponível | Carga líquida |
+| --- | ---: | ---: | ---: |
+| 12h | 34 MW | 44 MW | −10 MW |
+| 15h | 38 MW | 26 MW | 12 MW |
+| 17h | 39 MW | 2 MW | 37 MW |
 
-In [Public Consultation 33/2026](https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-propoe-novas-regras-para-preparar-a-rede-eletrica-para-geracao-solar-baterias-e-veiculos-eletricos), I proposed criteria for Brazil’s electricity regulator (ANEEL) to verify where and when distributed resources responded to an instruction and measure the net effect on load and generation. [Summary of my submission · 30 Nov 2026](https://axionnenergia.com/intelligence) · [Regulatory submissions](https://github.com/engineer-insight/engineer-insight/blob/main/regulatory/README.md)
+A demanda aumenta 5 MW e a disponibilidade solar cai 42 MW. A carga líquida varia **47 MW**. Às 17h, a hidro fornece no máximo 28 MW. A bateria pode entregar até 12 MW, mas por quanto tempo consegue cobrir a diferença de 9 MW? Isso depende da energia guardada, medida em MWh, e das perdas na descarga.
 
-## When does flexible demand help the grid?
+No fim, abra **Ver balanço e desempenho**. Compare o corte de geração solar, a energia não atendida e o excedente após o corte em tentativas de mesma duração. Nas corridas, **Repetir o mesmo cenário** permite mudar a estratégia sem mudar as condições. Para desafiar outra pessoa, copie o link no balanço da corrida. A pontuação fica no seu navegador.
 
-An industrial plant may reach peak demand hours before Brazil’s National Interconnected System (SIN) needs the most power. When customers shift consumption, I also look at when the load returns. If an entire fleet of electric vehicles starts charging as soon as the peak tariff period ends, for example, the feeder could see a new peak.
+## Como interpretar
 
-| Study | What I examined |
-| :--- | :--- |
-| [Industrial energy management · PUCRS, 2022](https://github.com/engineer-insight/energy-decision-support/blob/main/research/2022-gamificacao-gestao-energia/Felipe_Figueiro_Gamificacao_e_Gestao_de_Energia_Sintese.pdf) | I simulated demand reductions at ten industrial sites during each site’s peak hours. Revisiting the data in 2026, I found that at most four sites would have reduced consumption in any one hour. |
-| [Technical Note I · 22 Nov 2026, pp. 11 and 14](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-11-22_Nota_Tecnica_I_Tarifa_Hora_Certa.pdf) | The median rise in residual load from 15:00 to 19:00 grew from 11.24 GW in 2023 to 27.24 GW in 2026. Géremi Gilson Dranka and I examined this interval using ONS data for May through September of each year. |
-| [Technical Note II · 9 Dec 2026](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) | I simulated how the timing and duration of load recovery affect peak demand across 99 representative distribution networks. An assessment of a specific feeder requires local measurements. |
+O jogo usa uma cidade fictícia e dias simulados das 8h às 20h. A cada novo dia os estoques são renovados. A faixa de precisão é uma regra do jogo. O modelo não representa a rede de transmissão, a frequência elétrica, o despacho do SIN ou os custos da operação. A pergunta “Quem paga o pato?” é uma sátira. Os MWh de corte não se convertem diretamente em reais na conta de luz.
 
-[Residual load and ramps](https://github.com/engineer-insight/engineer-insight/blob/main/research/sin-operational-regimes/README.md) · [Battery storage](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/techno-economic-models.md) · [Time-of-use tariffs](https://github.com/engineer-insight/brazil-time-of-use-tariffs)
+**Para saber mais** · [CAISO — curva do pato](https://www.caiso.com/Documents/FlexibleResourcesHelpRenewables_FastFacts.pdf) · [ONS — gestão de excedentes](https://www.ons.org.br/Paginas/faq_curtailment.aspx) · [EIA — potência e duração de baterias](https://www.eia.gov/todayinenergy/detail.php?id=51798). Referências consultadas em 29/12/2026.
 
-## Press coverage
-
-- **6 May 2026.** [*Valor Econômico*](https://valor.globo.com/brasil/noticia/2026/05/06/cortes-de-gerao-renovvel-em-abril-correspondem-a-1876-pontos-percentuais-da-energia-produzida-calcula-consultor.ghtml) reported my curtailment figures for April and the first four months of 2026. The [public summary from GESEL/UFRJ](https://gesel.ie.ufrj.br/ife/ife-diario-6406/) includes the four-month total and the PLD valuation. [XP](https://conteudos.xpi.com.br/acoes/relatorios/congresso-pode-acelerar-tramitacao-de-pdl-que-invalida-lrcap-veja-o-radar-energia-xp-maio/) and [ABDIB](https://www.abdib.org.br/noticias-do-dia-07-05-2026/) also covered the same report.
-- **10 June 2026.** In a [*Valor Econômico* article reproduced by Painel Rio Verde](https://painelrioverde.wordpress.com/2026/06/10/ons-deve-acionar-plano-de-cortes-de-energia-por-mais-vezes/), I discussed how quickly other generators had to respond to the rise in residual load late in the afternoon of 7 June.
-
-## Articles in Portuguese
-
-- [A era da eletricidade exige olhar além da energia média](https://megawhat.uol.com.br/opiniao-da-comunidade/a-era-da-eletricidade-exige-olhar-alem-da-energia-media/) · *MegaWhat*, 4 Sep 2026 · [GESEL/UFRJ summary](https://gesel.ie.ufrj.br/ife/iecc-389/)
-- [Quando a flexibilidade do consumidor também beneficia o sistema](https://canalsolar.com.br/quando-flexibilidade-consumidor-tambem-benefecia-sistema/) · *Canal Solar*, 8 Nov 2026
-
-[ONS open data](https://dados.ons.org.br/) · [ANEEL](https://www.gov.br/aneel/pt-br) · [EPE](https://www.epe.gov.br/pt) · [Electricity markets and retail](https://github.com/engineer-insight/brazil-electricity-market) · [Research index](https://github.com/engineer-insight/engineer-insight/blob/main/research/README.md) · [Projects](https://github.com/engineer-insight/energy-decision-support/blob/main/README.md) · [Lattes CV](https://lattes.cnpq.br/5377588541788563)
-
----
-
-**Copyright © 2026 Felipe Figueiró. All rights reserved.** Academic citation with attribution is welcome.
-[Copyright and permitted use](./COPYRIGHT.md).
+Criação e concepção de [Felipe Figueiró](https://github.com/engineer-insight). A sátira dialoga com o artigo “Você é o ‘pato’ do setor elétrico”, de Edvaldo Santana, no Valor Econômico. Arte e trilha originais. Tipografia DM Sans sob SIL Open Font License 1.1, incluída no HTML.
