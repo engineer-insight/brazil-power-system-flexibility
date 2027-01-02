@@ -62,6 +62,14 @@ Demand grows by 5 MW while solar availability drops by 42 MW. Net load rises by 
 
 After a run, compare solar curtailment, unserved energy and surplus after curtailment over the same time interval. You can replay the same scenario or share a link to let another person try it. Your history stays in your browser.
 
+## Visit count
+
+To count visits, the game saves the last opening time in this browser. Both languages share the same counter. AWS Amplify receives a first or returning visit flag. The table stores daily totals only.The game never sends your nickname or score to the counter.
+
+The first counted visit in each browser profile counts as a new browser. Opening the game at least 30 minutes after the previous opening starts a new visit. Reloads and language switches within that window share one visit. A page visit counts even if the visitor never starts a game.
+
+These are estimates. Multiple devices and cleared storage can inflate counts. Blocked storage, network issues, Do Not Track and Global Privacy Control can lower them. Earlier visits cannot be reconstructed. [Open without counting](https://engineer-insight.github.io/brazil-power-system-flexibility/en/?contar=0).
+
 ## Optional leaderboard
 
 [View leaderboard](https://engineer-insight.github.io/brazil-power-system-flexibility/en/#ranking) · [GitHub comments](https://github.com/engineer-insight/brazil-power-system-flexibility/issues/5)

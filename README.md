@@ -62,6 +62,14 @@ A demanda aumenta 5 MW e a disponibilidade solar cai 42 MW. A carga líquida sob
 
 No fim, abra **Ver balanço e desempenho**. Compare o corte de geração solar, a energia não atendida e o excedente após o corte em tentativas de mesma duração. Nas corridas, **Repetir o mesmo cenário** permite mudar a estratégia sem mudar as condições. Para desafiar outra pessoa, copie o link no balanço da corrida. O histórico fica no navegador.
 
+## Contagem de visitas
+
+Para contar visitas, o jogo salva neste navegador o horário da última abertura. As versões em português e inglês compartilham a contagem. O AWS Amplify recebe a indicação de primeira visita ou retorno. A tabela guarda somente os totais por dia. O jogo não envia seu apelido nem sua pontuação ao contador.
+
+A primeira visita registrada em cada perfil do navegador conta como um navegador novo. Abrir o jogo depois de um intervalo de pelo menos 30 minutos desde a última abertura soma uma visita. Atualizações e trocas de idioma dentro desse intervalo ficam na mesma visita. O contador mede aberturas da página, independentemente de o visitante iniciar uma partida.
+
+Os valores são estimativas. Usar outro dispositivo ou apagar os dados do navegador pode aumentar o total. Bloqueios de armazenamento, falhas de rede, Do Not Track e Global Privacy Control podem reduzi-lo. O contador não recupera visitas anteriores à v1.3.0. [Abrir sem contar](https://engineer-insight.github.io/brazil-power-system-flexibility/?contar=0).
+
 ## Ranking opcional
 
 [Ver ranking](https://engineer-insight.github.io/brazil-power-system-flexibility/#ranking) · [Comentários no GitHub](https://github.com/engineer-insight/brazil-power-system-flexibility/issues/5)

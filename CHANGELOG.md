@@ -2,10 +2,11 @@
 
 [Jogar](https://engineer-insight.github.io/brazil-power-system-flexibility/) · [Desafio do dia](https://engineer-insight.github.io/brazil-power-system-flexibility/#daily) · [English guide](./en/README.md) · [Daily Challenge](https://engineer-insight.github.io/brazil-power-system-flexibility/en/#daily)
 
-O site acompanha o ramo `gh-pages`. Os ramos `game/v1.0.0`, `game/v1.1.0`, `game/v1.1.1`, `game/v1.2.0`, `game/v1.2.1` e `game/v1.2.2` preservam as versões do jogo. Cada publicação corresponde a um commit. A numeração começa com a última versão anterior ao rodízio do SIN.
+O site acompanha o ramo `gh-pages`. Os ramos `game/v1.0.0`, `game/v1.1.0`, `game/v1.1.1`, `game/v1.2.0`, `game/v1.2.1`, `game/v1.2.2` e `game/v1.3.0` preservam as versões do jogo. Cada publicação corresponde a um commit. A numeração começa com a última versão anterior ao rodízio do SIN.
 
-| Versão de 29/12/2026 | Mudança |
+| Versão | Mudança |
 | --- | --- |
+| [v1.3.0](https://github.com/engineer-insight/brazil-power-system-flexibility/tree/game/v1.3.0) | 02/01/2027 · Visitas e estimativa de novos navegadores. |
 | [v1.2.2](https://github.com/engineer-insight/brazil-power-system-flexibility/tree/game/v1.2.2) | Agradecimentos abertos por padrão e reconhecimento das conversas com Edvaldo Santana. |
 | [v1.2.1](https://github.com/engineer-insight/brazil-power-system-flexibility/tree/game/v1.2.1) | Agradecimentos aos três professores em português e inglês. |
 | [v1.2.0](https://github.com/engineer-insight/brazil-power-system-flexibility/tree/game/v1.2.0) | Carga líquida positiva e mínimo de geração convencional na cidade simulada. Tutorial, gráfico e balanço revisados nos dois idiomas. |
@@ -14,6 +15,10 @@ O site acompanha o ramo `gh-pages`. Os ramos `game/v1.0.0`, `game/v1.1.0`, `game
 | [v1.0.0](https://github.com/engineer-insight/brazil-power-system-flexibility/commit/feddf4d362aa586f705b8fb1454dd93f53180519) | Referência anterior ao rodízio. Inclui o tutorial opcional, orientações da segunda rodada e o ranking pelo GitHub. |
 | [Versão bilíngue](https://github.com/engineer-insight/brazil-power-system-flexibility/commit/4a92a22ad145df2559cd5a5c5b6480171e1a20e5) | Inclusão do inglês e do link de autoria, com português como padrão. |
 | [Primeira publicação](https://github.com/engineer-insight/brazil-power-system-flexibility/commit/b1b334207a8c111c024c51daac3092eb8d7c21d3) | Jogo, guia interativo, treinos e desafios. |
+
+## v1.3.0 • Contagem de visitas • 02/01/2027
+
+O jogo conta visitas e primeiras aberturas por navegador, com deduplicação entre português e inglês. A contagem começa nesta versão. Interrupções do serviço não impedem a partida. As regras, os dados do SIN, a duração das rodadas e o ranking permanecem iguais. [Método e limitações](./README.md#contagem-de-visitas).
 
 ## v1.2.2 • Agradecimentos abertos por padrão
 
@@ -99,6 +104,8 @@ No Chrome, cada partida passou por oito dimensões de tela em pixels CSS (320×5
 O intervalo medido pelo navegador também inclui a apresentação da primeira tela e o tempo até a detecção do resultado. Os testes automatizados de fluxo e do motor percorreram os cinco cenários nos dois idiomas.
 
 ## English
+
+Version 1.3.0 counts visits and first visits per browser across both languages. Earlier visits are unavailable. The game keeps working if the counter is offline. [Method and limitations](./en/README.md#visit-count).
 
 Version 1.2.2 shows [Acknowledgments](https://engineer-insight.github.io/brazil-power-system-flexibility/en/#acknowledgments) expanded by default under **Model, rules and sources**, giving the three professors equal prominence in both languages. The note for Edvaldo Santana now recognizes conversations about curtailment and its impact on consumers as well as the article that inspired the satire.
 
