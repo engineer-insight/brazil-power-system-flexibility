@@ -18,7 +18,7 @@
     // Skip read-only storage. A failed submission must not mark a first visit as counted.
     localStorage.setItem(key,known?String(last):'0');
     const controller=new AbortController();
-    const timeout=setTimeout(()=>controller.abort(),5500);
+    const timeout=setTimeout(()=>controller.abort(),15000);
     try{
       await increment(!known,controller.signal);
       localStorage.setItem(key,String(now));

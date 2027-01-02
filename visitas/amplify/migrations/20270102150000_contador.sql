@@ -1,4 +1,3 @@
--- Apply once as a versioned migration in the chosen Supabase project.
 -- The browser may add one visit per request. No visitor-level records.
 create schema pato_stats;
 revoke all on schema pato_stats from public, anon, authenticated;
@@ -15,10 +14,11 @@ returns boolean language plpgsql volatile security definer
 set search_path = ''
 as $$
 begin
+  -- Amplify enforces trustedOrigins. Some deployments also expose request metadata.
   if primeiro is null or
-     current_setting('request.method', true) is distinct from 'POST' or
+     coalesce(nullif(current_setting('request.method', true), ''), 'POST') <> 'POST' or
      (nullif(current_setting('request.headers', true), '')::jsonb ->> 'origin')
-       is distinct from 'https://engineer-insight.github.io' then
+       <> 'https://engineer-insight.github.io' then
     return false;
   end if;
   insert into pato_stats.diario as d (dia, visitas, novos)
@@ -30,4 +30,3 @@ end;
 $$;
 revoke all on function public.pato_visita(boolean) from public, anon, authenticated;
 grant execute on function public.pato_visita(boolean) to anon;
-notify pgrst, 'reload schema';

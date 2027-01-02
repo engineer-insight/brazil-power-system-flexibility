@@ -71,3 +71,14 @@
     page.visibilityState='visible';page.visibilitychange();await flush();
     assert.equal(requests.length,1);assert.equal(page.visibilitychange,undefined);
   });
+  test('AWS • a false response never marks a first visit as recorded', async()=>{
+    const {open,env,requests,store,flush}=visitHarness();
+    env.body=false;
+    open();await flush();
+    assert.equal(store.get('pato.visit.v1'),'0');
+    assert.equal(requests.length,1);
+    env.body=true;
+    open(true);await flush();
+    assert.deepEqual(requests.map(r=>JSON.parse(r.opts.body)),[{primeiro:true},{primeiro:true}]);
+    assert.equal(store.get('pato.visit.v1'),String(env.time));
+  });

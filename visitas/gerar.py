@@ -1,24 +1,41 @@
 from pathlib import Path
 from hashlib import sha256
 import base64,json,re,sys
-import os,shutil
+import shutil
+from datetime import datetime
+from zoneinfo import ZoneInfo
+from urllib.parse import urlsplit
 backend=Path(__file__).resolve().parent
 prev=backend.parent
 dest=prev/'build-visitas'
-if sys.argv[1:]==['--test']:
+testing=sys.argv[1:]==['--test']
+if testing:
     url='https://example.invalid'
-    public='sb_publishable_test'
-elif not sys.argv[1:]:
-    url=os.environ.get('PATO_URL','').rstrip('/')
-    public=os.environ.get('PATO_PUBLIC_KEY','')
-    if not re.fullmatch(r'https://[a-z0-9]+[.]supabase[.]co',url) or not re.fullmatch(r'sb_publishable_[a-zA-Z0-9_-]{16,}',public):
-        sys.exit('Configure PATO_URL and PATO_PUBLIC_KEY with a publishable key.')
+    public='test-only'
+elif sys.argv[1:]==['--aws']:
+    # Read only the public fields returned by aws amplifygen3 backend info.
+    cfg=json.load(sys.stdin)
+    if set(cfg)!={'BackendUrl','PublishableKey'}:
+        sys.exit('Expected BackendUrl and PublishableKey only')
+    url=cfg['BackendUrl'].rstrip('/')
+    public=cfg['PublishableKey']
+    parts=urlsplit(url)
+    if parts.scheme!='https' or parts.path or parts.query or parts.fragment or not re.fullmatch(
+        r'[a-z0-9][a-z0-9.-]*[.][a-z]{2,}',parts.netloc) or parts.netloc.endswith('.invalid'):
+        sys.exit('Invalid Amplify backend URL')
+    if not isinstance(public,str) or not re.fullmatch(r'[!-~]{16,4096}',public) or re.search(
+        r'[<>&]|^(?:AKIA|ASIA|sb_secret_|aws_secret|github_pat_|ghp_)',public,re.I):
+        sys.exit('Expected the published client key')
 else:
-    sys.exit('Usage: python3 visitas/gerar.py [--test]')
-endpoint=url+'/rest/v1/rpc/pato_visita'
+    sys.exit('Usage: python3 visitas/gerar.py --test | --aws < public-config.json')
+endpoint=url+'/rest/rpc/pato_visita'
+today=datetime.now(ZoneInfo('America/Sao_Paulo')).date()
 info=json.loads((prev/'version.json').read_text())
 if info['version']!='1.2.2':
     sys.exit('Expected v1.2.2 input')
+if dest.exists() and any(item.is_symlink() or (item.is_file() and
+        item.relative_to(dest).as_posix() not in {*info['files'],'version.json'}) for item in dest.rglob('*')):
+    sys.exit('Unexpected files in build-visitas')
 for f in info['files']:
     if not (prev/f).exists() and f.endswith('.jpg') and '--test' in sys.argv:continue
     if sha256((prev/f).read_bytes()).hexdigest()!=info['files'][f]['sha256']:
@@ -28,7 +45,7 @@ for f in info['files']:
 settings=json.loads((backend/'config.json').read_text())
 script=(backend/'count.js').read_text().replace('/* SERVICE */',(backend/'service.js').read_text().strip())
 settings['connect']=endpoint
-script=script.replace('ENDPOINT',endpoint).replace('PUBLISHABLE_KEY',public)
+script=script.replace('ENDPOINT',json.dumps(endpoint)).replace('PUBLISHABLE_KEY',json.dumps(public))
 code=(prev/'verify.cjs').read_text().replace('1.2.2','1.3.0')
 test=(backend/'visit-tests.inc').read_text().replace('/* CHECK_BACKEND */',(backend/'checks.inc').read_text().strip())
 key="  test('SIN v1"
@@ -82,9 +99,9 @@ doc=doc.replace('## English\n','''## English
 
 Version 1.3.0 counts visits and first visits per browser across both languages. Earlier visits are unavailable. The game keeps working if the counter is offline. [Method and limitations](./en/README.md#visit-count).
 ''')
-(dest/'CHANGELOG.md').write_text(doc)
+(dest/'CHANGELOG.md').write_text(doc.replace('02/01/2027',today.strftime('%d/%m/%Y')))
 manifest=json.loads((prev/'version.json').read_text())
-manifest.update(version='1.3.0',date='2027-01-02',branch='game/v1.3.0',previous=dict(version='1.2.2',branch='game/v1.2.2',commit='264526a2b530583ed8edf59e0f8953ed5b450ab9'))
+manifest.update(version='1.3.0',date=today.isoformat(),branch='game/v1.3.0',previous=dict(version='1.2.2',branch='game/v1.2.2',commit='264526a2b530583ed8edf59e0f8953ed5b450ab9'))
 for f in manifest['files']:
     if f.endswith('.jpg'):continue
     data=(dest/f).read_bytes()

@@ -1,0 +1,11 @@
+{
+  "name": "pato-visitas-figueiro",
+  "deploy": {"output_directory": "public"},
+  "backend": {
+    "auth": {
+      "appName": "Visitas ao jogo",
+      "emailAndPassword": {"enabled": true, "disableSignUp": true},
+      "trustedOrigins": ["https://engineer-insight.github.io"]
+    }
+  }
+}

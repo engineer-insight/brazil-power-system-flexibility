@@ -1,1 +1,4 @@
-{"connect":"ENDPOINT","pt":"O Supabase soma visitas e novos navegadores por dia, sem criar um identificador pessoal.","en":"Supabase adds up visits and new browsers each day without creating a personal identifier."}
+{
+  "pt": "O AWS Amplify recebe a indicação de primeira visita ou retorno. A tabela guarda somente os totais por dia.",
+  "en": "AWS Amplify receives a first or returning visit flag. The table stores daily totals only."
+}
